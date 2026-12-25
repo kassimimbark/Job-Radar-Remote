@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Radar Remote — Veille Emploi Télétravail</title>
+  <meta name="description" content="Radar statique d'offres d'emploi en télétravail : Instructional Design & E-learning, IA & Data / EdTech, et Développement Python / Web. Mis à jour toutes les 4 heures.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181b'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='14' font-weight='700' fill='%23ffffff'%3EJR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">JR</div>
+        <div>
+          <h1 class="site-title">Job Radar Remote</h1>
+          <p class="site-subtitle">
+            Veille automatisée 100 % télétravail — Instructional Design, IA &amp; EdTech, Python &amp; Web
+          </p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="status-meta" aria-live="polite">
+          <div class="meta-item">
+            <span class="meta-label">Mise à jour</span>
+            <time id="updated-at" class="meta-value">—</time>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Offres affichées</span>
+            <span id="visible-count" class="meta-value">0</span>
+          </div>
+        </div>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="theme-toggle"
+          aria-label="Activer le mode sombre"
+          aria-pressed="false"
+          title="Changer de thème (clair / sombre)"
+        >
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span id="theme-toggle-label" class="theme-toggle-label">Sombre</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls-panel" aria-label="Filtres et recherche">
+      <div class="controls-row">
+        <div class="search-field">
+          <label for="search-input" class="sr-only">Rechercher une offre</label>
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M9 15.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm7 1.5-3.35-3.35" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Rechercher par titre, entreprise, mot-clé (ex. Storyline, LLM, FastAPI)…"
+            autocomplete="off"
+          >
+          <button id="clear-search" type="button" class="clear-btn" aria-label="Effacer la recherche" hidden>
+            &times;
+          </button>
+        </div>
+
+        <div class="date-field">
+          <label for="date-select" class="date-label">Archive</label>
+          <select id="date-select" aria-label="Sélectionner une date d'archive">
+            <option value="latest">Vue récente (latest.json)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="scope-bar">
+        <div id="scope-filters" class="scope-tabs" role="tablist" aria-label="Filtrer par zone géographique">
+          <button type="button" class="scope-btn is-active" data-scope="all" role="tab" aria-selected="true">
+            Toutes les zones <span class="tab-count" data-scope-count="all">0</span>
+          </button>
+          <button type="button" class="scope-btn" data-scope="maroc" role="tab" aria-selected="false">
+            Maroc <span class="tab-count" data-scope-count="maroc">0</span>
+          </button>
+          <button type="button" class="scope-btn" data-scope="international" role="tab" aria-selected="false">
+            International <span class="tab-count" data-scope-count="international">0</span>
+          </button>
+        </div>
+
+        <div class="subfilters">
+          <div class="subfilter-field">
+            <label for="modality-select" class="date-label">Modalité</label>
+            <select id="modality-select" aria-label="Filtrer par modalité">
+              <option value="all">Toutes</option>
+              <option value="presentiel">Présentiel</option>
+              <option value="remote">À distance</option>
+              <option value="hybride">Hybride</option>
+            </select>
+          </div>
+          <div class="subfilter-field">
+            <label for="sector-select" class="date-label">Secteur</label>
+            <select id="sector-select" aria-label="Filtrer par secteur">
+              <option value="all">Tous</option>
+              <option value="public">Public (État)</option>
+              <option value="prive">Privé</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="category-filters" class="category-tabs" role="tablist" aria-label="Filtrer par domaine">
+        <button type="button" class="tab-btn is-active" data-category="all" role="tab" aria-selected="true">
+          Toutes <span class="tab-count" data-count-for="all">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="vacation-teaching" role="tab" aria-selected="false">
+          Vacation &amp; Formation IA <span class="tab-count" data-count-for="vacation-teaching">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="emploi-public-maroc" role="tab" aria-selected="false">
+          Emploi Public (État — Maroc) <span class="tab-count" data-count-for="emploi-public-maroc">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="instructional-design" role="tab" aria-selected="false">
+          Instructional Design &amp; E-learning <span class="tab-count" data-count-for="instructional-design">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="ai-data-edtech" role="tab" aria-selected="false">
+          IA &amp; Data / EdTech <span class="tab-count" data-count-for="ai-data-edtech">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="python-web-dev" role="tab" aria-selected="false">
+          Développement Python / Web <span class="tab-count" data-count-for="python-web-dev">0</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="loading-state" class="state-banner" role="status">
+      Chargement des offres en cours…
+    </div>
+
+    <div id="error-state" class="state-banner state-error" role="alert" hidden></div>
+
+    <div id="empty-state" class="state-banner state-empty" hidden>
+      <p>Aucune offre ne correspond à vos critères actuels.</p>
+      <button id="reset-filters" type="button" class="reset-btn">Réinitialiser les filtres</button>
+    </div>
+
+    <div id="jobs-container" class="jobs-sections"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Job Radar Remote</strong> — Interface statique alimentée toutes les 4 h via GitHub Actions (sans appel direct aux jobboards).
+      </p>
+      <p class="footer-note">
+        Déduplication SHA-256 &bull; Historique borné à 30 jours / 300 offres récentes.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
