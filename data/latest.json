@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:05:20Z",
+  "updated_at": "2026-12-25T21:13:58Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -8,10 +8,10 @@
   ],
   "counts_by_category": {
     "instructional-design": 30,
-    "vacation-teaching": 84,
+    "vacation-teaching": 73,
     "emploi-public-maroc": 0,
-    "ai-data-edtech": 92,
-    "python-web-dev": 94
+    "ai-data-edtech": 95,
+    "python-web-dev": 102
   },
   "categories": [
     {
@@ -36,6 +36,148 @@
     }
   ],
   "jobs": [
+    {
+      "id": "a961f19824666615d7b0f21bf6662e66bcb9b605da85d9e54b4fef8f4757915e",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "prompt engineering",
+        "mlops",
+        "pytorch",
+        "tensorflow"
+      ],
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-25T15:31:28Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "8605ff2d3d60b57d2b3dd8620c3ff080489fbffb25a1eb78171ad4939299ced8",
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data engineer"
+      ],
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-25T15:31:28Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "2ffc9b158fc9e79ce85cdb95ae25ba66ba06e199f0f81f4fd82e00783f87e31a",
+      "title": "AI Engineer",
+      "company": "ShopFully",
+      "link": "https://jobicy.com/jobs/171566-ai-engineer-9",
+      "location": "Italy,  Spain",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we…",
+      "published_at": "2026-12-25T15:23:08Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "71f00441e6aac3fc46cc4bc482066c67aa95c7457ca32795f8b74eeb69a8fde6",
+      "title": "Staff Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+      "location": "EMEA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "javascript",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We…",
+      "published_at": "2026-12-25T13:17:47Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "29247ef634d189466a9f5d80e3d292588911de825bc3a62da668a113f3536757",
+      "title": "Senior Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171526-senior-software-engineer-44",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Ayrshare, one of our growing brands at saas.group. Ayrshare offers a unified social media API to post, schedule, analyze, comment, and message across 13+ networks — letting developers integrate social media features in minutes while…",
+      "published_at": "2026-12-25T13:17:34Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "8065ddb72e707912c10cecfec7cc0801dcf06a35e7b70677f958e027a5e278ec",
+      "title": "Lead Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171522-lead-software-engineer-4",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Aplano team, one of our growing brands at saas.group. Aplano is shift planning and time tracking software for businesses where no two weeks look alike: pharmacies, care services, retail, restaurants and cleaning companies. Teams of…",
+      "published_at": "2026-12-25T13:17:15Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
     {
       "id": "be95abfd5ff35a0c14195b750af20c08b852775937eeaa76dd84f864b3e06bb5",
       "title": "Senior Software Engineer, Database Reliability",
@@ -3986,6 +4128,126 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "150d3e19b70e6aceffd5c2191488f134eabcd5ce140150044cc2b5437acdca4b",
+      "title": "VP of Engineering",
+      "company": "Oscilar",
+      "link": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Vice President of Engineering Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud,…",
+      "published_at": "2026-11-27T15:44:08Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "9fb0db4a80fa1e3dc9dd5245bc5b42d830e2052ae58ae3a477c90f0b410ffe91",
+      "title": "Senior iOS Engineer",
+      "company": "Tilt",
+      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
+      "published_at": "2026-11-27T14:20:38Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "be8356806c68d31ecadb44359ac114a52b2e970f169fd7f6060758f58e5054c9",
+      "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+      "company": "Oscilar",
+      "link": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely…",
+      "published_at": "2026-11-27T12:40:39Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "5bef0ae8c65fa2b838de245ce34e0b2d783cafc099eb84f0e0c0f1f243f10e40",
+      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
+      "company": "Vultr",
+      "link": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
+      "published_at": "2026-11-27T11:40:39Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "2dd7abeed31ef3578e730aad8e96d2d437ffd89f392da840fa19840f7f4523b0",
+      "title": "QA Automation Engineer",
+      "company": "Sardine",
+      "link": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "javascript",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and…",
+      "published_at": "2026-11-27T11:20:51Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
       "id": "fe7ec0cd8e094b319ac46a074f190cbd87a9fed9917028b2bf7164181b9386f8",
       "title": "Senior Application Security Engineer",
       "company": "Paxos",
@@ -6661,259 +6923,6 @@
       "source": "Meridial",
       "description": "Are you a Litoraleño language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
       "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "efe81550007dc1fa83236a042cd251c1da97dbbc797e32e8c3bbbf252555147a",
-      "title": "Norteno Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809657101",
-      "location": "Mexico",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Norteño language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9cc5e1aeb9334dfa927b0e8e05bd5d8bf98b6a978dee51415c4cd89a6350a5a1",
-      "title": "Paulistano Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809679101",
-      "location": "Brazil",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Paulistano language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9029fe1c4dea067274f04085ec91e0222f783dd8edff6f3a0bcdf6cbb924e6a9",
-      "title": "Tsugaru Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809667101",
-      "location": "Japan",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Tsugaru language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9575fa66e3757371578420e6f539ef2480c67db985a8d3430e0a6ce5c63295f3",
-      "title": "Xiang Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809682101",
-      "location": "Singapore",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Xiang language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "b7dca5076bd9a5b5f931c29559e88905859f86527225b5e58d3f6fe6b843c22a",
-      "title": "Yucateco Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809658101",
-      "location": "Mexico",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Yucateco language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2b5d756755e98a827d1892ab9e7db33942cd538fc703cd6a4750af287bc2a951",
-      "title": "Alentejano Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809672101",
-      "location": "Portugal",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an Alentejano language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "db2222f5e1fc366e560da60099c10d8e768f84212a1d7d4c888e0f390dabd8c9",
-      "title": "Alexandrian Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809660101",
-      "location": "Egypt",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an Alexandrian language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "54bf0f851cb53ae62dd6a4ba239a122bdbc65c4a5261b02210b5f448e8f1e220",
-      "title": "Bedawi Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809661101",
-      "location": "Egypt",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Bedawi language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d76d05483acf816efc961179d8994fc742b5a4ffe9c5e2ac5efe7ea36f885ca2",
-      "title": "Carioca Dialect Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4809675101",
-      "location": "Brazil",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a Carioca language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "3f34d0c042052cb1a9dc52ef7870137c6bb1042f2abd50b2f7bab38be43ee67a",
-      "title": "German Language Specialist (Android Device) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4805866101",
-      "location": "Australia",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a German language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9516293663ef879bfc532403d60cf03e582cb887618f0ce3008dcce5d4dc3504",
-      "title": "German Language Specialist (Android Device) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4804995101",
-      "location": "Africa - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a German language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:36Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]

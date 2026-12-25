@@ -1,15 +1,157 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T12:05:20Z",
-  "total_jobs": 961,
+  "updated_at": "2026-12-25T21:13:58Z",
+  "total_jobs": 972,
   "counts_by_category": {
     "instructional-design": 36,
     "vacation-teaching": 715,
     "emploi-public-maroc": 0,
-    "ai-data-edtech": 104,
-    "python-web-dev": 106
+    "ai-data-edtech": 107,
+    "python-web-dev": 114
   },
   "jobs": [
+    {
+      "id": "a961f19824666615d7b0f21bf6662e66bcb9b605da85d9e54b4fef8f4757915e",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "prompt engineering",
+        "mlops",
+        "pytorch",
+        "tensorflow"
+      ],
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-25T15:31:28Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "8605ff2d3d60b57d2b3dd8620c3ff080489fbffb25a1eb78171ad4939299ced8",
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data engineer"
+      ],
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-25T15:31:28Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "2ffc9b158fc9e79ce85cdb95ae25ba66ba06e199f0f81f4fd82e00783f87e31a",
+      "title": "AI Engineer",
+      "company": "ShopFully",
+      "link": "https://jobicy.com/jobs/171566-ai-engineer-9",
+      "location": "Italy,  Spain",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we…",
+      "published_at": "2026-12-25T15:23:08Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "71f00441e6aac3fc46cc4bc482066c67aa95c7457ca32795f8b74eeb69a8fde6",
+      "title": "Staff Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+      "location": "EMEA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "javascript",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We…",
+      "published_at": "2026-12-25T13:17:47Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "29247ef634d189466a9f5d80e3d292588911de825bc3a62da668a113f3536757",
+      "title": "Senior Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171526-senior-software-engineer-44",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Ayrshare, one of our growing brands at saas.group. Ayrshare offers a unified social media API to post, schedule, analyze, comment, and message across 13+ networks — letting developers integrate social media features in minutes while…",
+      "published_at": "2026-12-25T13:17:34Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "8065ddb72e707912c10cecfec7cc0801dcf06a35e7b70677f958e027a5e278ec",
+      "title": "Lead Software Engineer",
+      "company": "saas.group",
+      "link": "https://jobicy.com/jobs/171522-lead-software-engineer-4",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "This role is part of our Aplano team, one of our growing brands at saas.group. Aplano is shift planning and time tracking software for businesses where no two weeks look alike: pharmacies, care services, retail, restaurants and cleaning companies. Teams of…",
+      "published_at": "2026-12-25T13:17:15Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
     {
       "id": "be95abfd5ff35a0c14195b750af20c08b852775937eeaa76dd84f864b3e06bb5",
       "title": "Senior Software Engineer, Database Reliability",
@@ -3958,6 +4100,126 @@
       "description": "Headquarters: United States - Remote, EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is…",
       "published_at": "2026-11-27T18:31:16Z",
       "fetched_at": "2026-12-25T11:12:24Z"
+    },
+    {
+      "id": "150d3e19b70e6aceffd5c2191488f134eabcd5ce140150044cc2b5437acdca4b",
+      "title": "VP of Engineering",
+      "company": "Oscilar",
+      "link": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Vice President of Engineering Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud,…",
+      "published_at": "2026-11-27T15:44:08Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "9fb0db4a80fa1e3dc9dd5245bc5b42d830e2052ae58ae3a477c90f0b410ffe91",
+      "title": "Senior iOS Engineer",
+      "company": "Tilt",
+      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
+      "published_at": "2026-11-27T14:20:38Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "be8356806c68d31ecadb44359ac114a52b2e970f169fd7f6060758f58e5054c9",
+      "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+      "company": "Oscilar",
+      "link": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely…",
+      "published_at": "2026-11-27T12:40:39Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "5bef0ae8c65fa2b838de245ce34e0b2d783cafc099eb84f0e0c0f1f243f10e40",
+      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
+      "company": "Vultr",
+      "link": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
+      "published_at": "2026-11-27T11:40:39Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
+    },
+    {
+      "id": "2dd7abeed31ef3578e730aad8e96d2d437ffd89f392da840fa19840f7f4523b0",
+      "title": "QA Automation Engineer",
+      "company": "Sardine",
+      "link": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "javascript",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and…",
+      "published_at": "2026-11-27T11:20:51Z",
+      "fetched_at": "2026-12-25T21:13:58Z"
     },
     {
       "id": "fe7ec0cd8e094b319ac46a074f190cbd87a9fed9917028b2bf7164181b9386f8",
