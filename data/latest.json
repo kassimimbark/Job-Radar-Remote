@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:31:42Z",
+  "updated_at": "2026-12-26T14:49:15Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -8,11 +8,11 @@
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 30,
-    "vacation-teaching": 67,
+    "instructional-design": 31,
+    "vacation-teaching": 56,
     "emploi-public-maroc": 2,
-    "ai-data-edtech": 96,
-    "python-web-dev": 105
+    "ai-data-edtech": 99,
+    "python-web-dev": 112
   },
   "categories": [
     {
@@ -37,6 +37,286 @@
     }
   ],
   "jobs": [
+    {
+      "id": "0ad21b33623e0c0bad98d1e7b9f31ef4126808b1023f71e46f0b26a2ab724e9e",
+      "title": "Remote Accounting Expert, AI Trainer",
+      "company": "Accountingfly",
+      "link": "https://weworkremotely.com/remote-jobs/accountingfly-remote-accounting-expert-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "ai trainer",
+        "work from anywhere",
+        "fully remote"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, Oregon Job Description Job Description Job Title: Remote Accounting Expert, AI Trainer Job ID: 1061580 Date Posted: December 16, 2026 Employment Type: Contract, 10+ hrs/week starting point (more hours available) Hiring Company…",
+      "published_at": "2026-12-26T13:02:41Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "1376be8aa2289759d17632dbc7efeb03f871dd5e74351a10e85aad010fd41796",
+      "title": "Senior Software Engineer (AI Tooling Platform)",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:29Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "a1f25a29da2038456fd919da32558d4c7e60d6b9024b5c47d196a8fbbe86b51b",
+      "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171823-senior-software-developer-inference-infrastructure-token-factory",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software developer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:14Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "f08a5c056d8db07854a914e18f1f1bdde9f9637158121f9aa9e73d084c2472ef",
+      "title": "Senior Product Analyst / Data Scientist",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171821-senior-product-analyst-data-scientist-2",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:10Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "3cfc27973ce82fce6964995829c69175a613f94f7f8c9f7e9cf9ed1a5c99f420",
+      "title": "Senior Fullstack Engineer",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171819-senior-fullstack-engineer-7",
+      "location": "Europe,  Israel",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "fullstack",
+        "full-stack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:08Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "df0417968947aef6f7136df313213254bdffe7cc743a2b427017d88d028e781b",
+      "title": "Senior Data Engineer",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171818-senior-data-engineer-18",
+      "location": "Europe,  Israel",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:06Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "55aaa468b8d32132f3c3069572e1fbcb4885b1725aaccaf5d309bbc014b80db7",
+      "title": "Senior Customer AI Engineer - Token Factory",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/171817-senior-customer-ai-engineer-token-factory-3",
+      "location": "Singapore",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Technical Support"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-26T11:31:04Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "77ed71dd4776884667e67327fcf39a4ae50aa2a197748eab3b9fed9605ef5695",
+      "title": "Backend Engineer",
+      "company": "Drivetrain",
+      "link": "https://jobicy.com/jobs/171804-backend-engineer-6",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning & decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco…",
+      "published_at": "2026-12-26T10:26:01Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "98a9b8eab98d233c6c4a57b88fb3f6148e859c0e3f1653ebee3e6e9cd0b28047",
+      "title": "Curriculum Developer",
+      "company": "Tailscale",
+      "link": "https://jobicy.com/jobs/171787-curriculum-developer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "instructional-design",
+      "category_label": "Instructional Design & E-learning",
+      "matched_keywords": [
+        "e-learning",
+        "curriculum developer"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the…",
+      "published_at": "2026-12-26T08:21:24Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "eddbfd367f814c555b0107c8f86edc5cdef7f743ab2528c27d27cde03eeb884e",
+      "title": "Software Engineer Intern",
+      "company": "ShopBack",
+      "link": "https://jobicy.com/jobs/171777-software-engineer-intern",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Journey The ShopBack Group is Asia-Pacific's leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States. Driven by the vision to make every day more rewarding, ShopBack…",
+      "published_at": "2026-12-26T08:20:53Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "7806a93f643cd1deaeb993dcacb32003efc425ee719b66ece49595db296c4929",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+      "location": "Remote job",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend"
+      ],
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we…",
+      "published_at": "2026-12-26T06:52:09Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "b0f733163ca659ca5c261d86707cf0066fac0d454aa30eae41def4555a676a3f",
+      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+      "company": "epilot GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+      "location": "Remote job",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "frontend",
+        "backend",
+        "javascript",
+        "typescript"
+      ],
+      "tags": [
+        "Tech",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Are you ready to be a technology leader in the SaaS space? Join epilot! We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software,…",
+      "published_at": "2026-12-26T06:51:58Z",
+      "fetched_at": "2026-12-26T14:49:15Z"
+    },
     {
       "id": "07b0cd57a2d4dca7332c5341a6de900468dd6a837e23c27fc6f6670c47bf1b07",
       "title": "Senior Analytics Specialist",
@@ -6655,274 +6935,6 @@
       ],
       "source": "Meridial",
       "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "1f8461204edf143aa2e5810243001753ae05d169f7a89de783ad004e7efdc0b7",
-      "title": "English (Ireland) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4840294101",
-      "location": "Ireland",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "1ce5f824595cf09177c52f6d911a00790d7fe4893c5e8ff8923376cc1c293897",
-      "title": "English (Malta) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4835953101",
-      "location": "Malta",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "334a825463a242df2a5300761ccf4023c723a56ef3fde29349d771591d8d557f",
-      "title": "English (United Kingdom) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4835696101",
-      "location": "United Kingdom",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d51abcdf0075ff418ae359570b11945bc7c282048ff27b9d42d530cb31d57c4b",
-      "title": "Finance and Insurance Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842757101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Finance & Mathematics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Finance and Insurance Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade financial and insurance deliverables, their accuracy…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "824ecc2ae0d11116e165905f4ec73fbddd1b310e115c86fdec08053a26415808",
-      "title": "French (Canada) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4844644101",
-      "location": "Canada",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you a French language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ac306e22f37f0da1db29ed57ec93f60b1fd0086761338d43b69b6bbc3001eb1d",
-      "title": "Government Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842765101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "public",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "History"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Government Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade public policy memos, regulatory frameworks, and civic administration…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2d45fd3d28e18fd5b9fa7647277b6f392d1e2dd24290aa140bcefc255422bf56",
-      "title": "Healthcare & Social Assistance Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842759101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Medical/Healthcare"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Healthcare and Social Assistance Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade medical summaries, patient care workflows, and…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "215839060ccec5df512509886d6ddcceb55d8966005166cf7d3ff65a2c5876a5",
-      "title": "Information Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842761101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Engineering & Technology"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Information Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade data management strategies, information retrieval systems, and…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "339d6bd2b41d4a501cfedb349ba7549265c6a01ff0f7f5a3898e1dfcac651f45",
-      "title": "Java Coding Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4840254101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Engineering & Technology"
-      ],
-      "source": "Meridial",
-      "description": "Java Coding Specialist - Freelance AI Trainer Project United States of America Are you a Java expert who can spot a flawed abstraction from across a codebase? Large-scale language models are evolving from clever chatbots into engines of real scientific and…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8f7f4736c0990bc5c889ac315da941d1fd72494e8679de55a7b8492c47064002",
-      "title": "Real Estate, Rental and Leasing Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842767101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Real Estate, Rental, and Leasing Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade property valuations, lease agreements, and real…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "0f4c7d23751c3749d8e9d1e0748127f2c7eb19778628ccde2f05aa3070729209",
-      "title": "Retail Trade Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842766101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Retail Trade Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade retail strategies, merchandising plans, and omnichannel workflows,…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "045f471ec00173a66b68fe7ce08f57f7e523c4f63acbb6b0e8dee5798ff9b2d3",
-      "title": "Scientific and Technical Service Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842758101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Sciences"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Scientific and Technical Service Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade scientific analyses, technical reports, and…",
       "published_at": "2026-11-09T18:14:38Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
