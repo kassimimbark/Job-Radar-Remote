@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T05:31:42Z",
+  "total_jobs": 6,
+  "counts_by_category": {
+    "instructional-design": 0,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 2,
+    "ai-data-edtech": 1,
+    "python-web-dev": 3
+  },
+  "jobs": [
+    {
+      "id": "07b0cd57a2d4dca7332c5341a6de900468dd6a837e23c27fc6f6670c47bf1b07",
+      "title": "Senior Analytics Specialist",
+      "company": "Qventus",
+      "link": "https://jobicy.com/jobs/171691-senior-analytics-specialist-2",
+      "location": "LATAM",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "generative ai",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "On this journey for over 12 years, Qventus is leading the transformation of healthcare. We enable hospitals to focus on what matters most: patient care. Our innovative solutions harness the power of machine learning, generative AI, and behavioral science to…",
+      "published_at": "2026-12-26T01:21:41Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    },
+    {
+      "id": "f6e2a6ff97339f2dfed4ba40f3b333dbe0b074e7b15aa8cab45faf0b04ee6eea",
+      "title": "Software Developer",
+      "company": "Tubi",
+      "link": "https://jobicy.com/jobs/171678-software-developer-3",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "software developer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Software Developer (Tubi, Inc.; San Francisco, California): Work with product management and other stakeholders (Backend, product, and UI/UX) to iterate on new features. Expertise as a technical subject matter expert: Mentoring fellow engineers,…",
+      "published_at": "2026-12-26T00:20:53Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    },
+    {
+      "id": "265a4b0aa0c0407a39941ec575ce414295b462f8caf17ec26a6a4620f187f39c",
+      "title": "Principal Software Engineer",
+      "company": "BJAK",
+      "link": "https://jobicy.com/jobs/171668-principal-software-engineer-4",
+      "location": "Australia",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible…",
+      "published_at": "2026-12-25T23:21:48Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    },
+    {
+      "id": "2d03e5dbb068cfe403b509a39e0f0eabdeec2f5c8e6139797ea19b41a1311735",
+      "title": "Data Analyst",
+      "company": "MKS2 Technologies",
+      "link": "https://jobicy.com/jobs/171652-data-analyst-6",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "data analyst"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the…",
+      "published_at": "2026-12-25T22:20:59Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    },
+    {
+      "id": "e6d42a104619ede69a0d6b7f9e8e407fdcf72f89af1a2d65baf2b593c1e780ea",
+      "title": "Data Analyst/ Scrum Master",
+      "company": "MKS2 Technologies",
+      "link": "https://jobicy.com/jobs/171657-data-analyst-scrum-master",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data analyst"
+      ],
+      "tags": [
+        "Project & Program Management"
+      ],
+      "source": "Jobicy",
+      "description": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the…",
+      "published_at": "2026-12-25T22:20:54Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    },
+    {
+      "id": "75d54e71be3f2dfcac5e3862a8d5054a6af92811a882261108d41f92d3c30735",
+      "title": "DevOps Engineer W/M (remote) 🇪🇺",
+      "company": "Pennylane SAS",
+      "link": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "frontend",
+        "backend",
+        "react"
+      ],
+      "tags": [
+        "Tech"
+      ],
+      "source": "Arbeitnow",
+      "description": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision?…",
+      "published_at": "2026-12-25T21:40:12Z",
+      "fetched_at": "2026-12-26T05:31:42Z"
+    }
+  ]
+}
