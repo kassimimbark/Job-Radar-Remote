@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:49:15Z",
+  "updated_at": "2026-12-26T20:00:13Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -9,10 +9,10 @@
   ],
   "counts_by_category": {
     "instructional-design": 31,
-    "vacation-teaching": 56,
-    "emploi-public-maroc": 2,
-    "ai-data-edtech": 99,
-    "python-web-dev": 112
+    "vacation-teaching": 45,
+    "emploi-public-maroc": 4,
+    "ai-data-edtech": 101,
+    "python-web-dev": 119
   },
   "categories": [
     {
@@ -38,6 +38,187 @@
   ],
   "jobs": [
     {
+      "id": "58d1387f1ad586ee798778a2a10261acf922fcd60161e4bd3743a0dd81758685",
+      "title": "Staff Software Engineer, iOS",
+      "company": "Butterfly Network, Inc.",
+      "link": "https://jobicy.com/jobs/171877-staff-software-engineer-ios",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Staff Software Engineer - iOS Company Description Butterfly Network, Inc. (NYSE: BFLY) is driving a digital revolution in ultrasound imaging and sensing with its proprietary Ultrasound-on-Chip™ semiconductor technology and software solutions. Butterfly first…",
+      "published_at": "2026-12-26T15:27:40Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "1542d10a6a784f348b2492852458834981dd04bbe7c8789d073251fa84911242",
+      "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+      "location": "LATAM,  Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI,…",
+      "published_at": "2026-12-26T14:47:06Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "a24f10d7acbd07835ce81ae50de3533177a70918350fce40f5974c33625d11d8",
+      "title": "Software Engineer - Ubuntu Server Certification",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+      "location": "LATAM,  Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "QA & Testing"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their…",
+      "published_at": "2026-12-26T14:46:51Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "4bce23946522fa2fd934d53158c5ea51f13e9c09d1b967d3ce375aa4bbdb94cb",
+      "title": "Software Engineer (Python/Linux/Packaging)",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
+      "location": "LATAM,  Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI,…",
+      "published_at": "2026-12-26T14:46:34Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "18a0226e4fbaaded569e7dab6dc9d8574af797489bb22b9630648c1dc87f9ed1",
+      "title": "Machine Learning Platform Engineer",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/171846-machine-learning-platform-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-26T13:31:01Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "2ea79d8a1b67099d0c151f1b9e0d2a41ea676aac4c5dba60178a93f6185f1ea0",
+      "title": "Analytics Engineer",
+      "company": "Solace",
+      "link": "https://jobicy.com/jobs/171845-analytics-engineer-7",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with…",
+      "published_at": "2026-12-26T13:30:46Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "d5205f55439719ac44963942adedcb4ddf994e6d53a970dee5b22c2c540b1bdd",
+      "title": "Lead Data Scientist, Product",
+      "company": "Descript",
+      "link": "https://jobicy.com/jobs/171843-lead-data-scientist-product",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Our vision is to build the next generation platform to enable easy and fast creation of audio and video content powered by cutting-edge AI. Building a revolutionary way to record, transcribe, edit, and mix spoken audio and video comes with a series of unique…",
+      "published_at": "2026-12-26T13:30:42Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "9514a4634de89dfb968c88b4de3375f26de9983b0a999d208bf7f7f0646e08fb",
+      "title": "Machine Learning Engineer",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/171841-machine-learning-engineer-11",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-26T13:30:38Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
       "id": "0ad21b33623e0c0bad98d1e7b9f31ef4126808b1023f71e46f0b26a2ab724e9e",
       "title": "Remote Accounting Expert, AI Trainer",
       "company": "Accountingfly",
@@ -60,6 +241,51 @@
       "description": "Headquarters: Remote, Oregon Job Description Job Description Job Title: Remote Accounting Expert, AI Trainer Job ID: 1061580 Date Posted: December 16, 2026 Employment Type: Contract, 10+ hrs/week starting point (more hours available) Hiring Company…",
       "published_at": "2026-12-26T13:02:41Z",
       "fetched_at": "2026-12-26T14:49:15Z"
+    },
+    {
+      "id": "b1a92ecffcd6de48402c2504ccadab91072dcf68e969517d373e637ee1d0226c",
+      "title": "Software Engineer - Python - Cloud - graduate level",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+      "location": "LATAM,  Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI,…",
+      "published_at": "2026-12-26T12:36:54Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "70a30274b369dd028b3f9498852eb221a15538c8bc438748a040191fc1e1525b",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI,…",
+      "published_at": "2026-12-26T12:36:04Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
     },
     {
       "id": "1376be8aa2289759d17632dbc7efeb03f871dd5e74351a10e85aad010fd41796",
@@ -4477,6 +4703,60 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "649a4a806929b91b78951c6292f7a773138f0237f8441c13deb8c3765d830181",
+      "title": "Software Engineer II, EPD Ads",
+      "company": "Pinterest",
+      "link": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "backend",
+        "back-end",
+        "javascript",
+        "react"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
+      "published_at": "2026-11-28T06:01:53Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
+      "id": "99aa606a5a54f66f6ca53c94488aef8aa32ef18b1919572e5eacc9b23bc3e4f4",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "link": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "frontend",
+        "front-end",
+        "backend",
+        "back-end"
+      ],
+      "tags": [
+        "Front-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best,…",
+      "published_at": "2026-11-28T06:00:59Z",
+      "fetched_at": "2026-12-26T20:00:13Z"
+    },
+    {
       "id": "e6f9a14f467dde3d3d9c489e12cc21fc16e154ca1100d106c87c558a27eeda62",
       "title": "Senior Software Engineer I, Agent Engineering (Remote Eligible)",
       "company": "Smartsheet",
@@ -6670,273 +6950,6 @@
       "description": "We are offering a project-based opportunity for independent contributors who are curious about artificial intelligence and excited to learn how advanced AI models are built, evaluated, and improved. These opportunities may be suitable for people who are…",
       "published_at": "2026-11-09T18:14:39Z",
       "fetched_at": "2026-12-25T12:05:20Z"
-    },
-    {
-      "id": "a9e43387d1304d7316790745a88dc6263bf377a727588b36411fe2abe6b2367d",
-      "title": "3D Modeling & Python Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4857878101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "javascript"
-      ],
-      "tags": [
-        "Engineering & Technology"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent 3D Modeling and Python Specialists to provide their expertise for a specialized AI 3D asset collection project. As AI models increasingly generate and interact with 3D environments, their accuracy relies entirely…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "4b9a3c0603629cfb3e80cccaf9d78f9defc01572496693d713c697815e6bf849",
-      "title": "Agentic Audio Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4856900101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "A project dedicated to assessing and benchmarking advanced agentic audio models against leading systems. The program’s mission is to evaluate and optimize model performance for real-world customer support use cases. Responsibilities Create and execute…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d4fd5284864e5de9a1f16cd5e95da5511b230c0a9c874e33b953b51b20955517",
-      "title": "English (Singapore) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4844633101",
-      "location": "Singapore",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8854df3f55a8d0a3a3f73f5bd914100ea5ad9d86ffde4687960a262738dd83d0",
-      "title": "Language Alignment & Resource Partner (Maori) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4859162101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Māori language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "df3875bee0d28b384bee984060470a90cdb4859be60f3d483b71c7e055b5f683",
-      "title": "Language Alignment & Resource Partner (Taiwanese) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4859164101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Taiwanese language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "09ab3628bbb4d8a1116c3f206e6744633e8b08913453b91c943b4022977f5319",
-      "title": "LaTeX Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4851533101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Engineering & Technology"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent LaTeX Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate complex long-form content that blends mathematical and technical formatting with creative…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "77ae0c55ff7f9d10b27bfb0f4d13d0e2332d00ff615914192dce72805fc3aea9",
-      "title": "Manufacturing Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842760101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Manufacturing Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade production workflows, supply chain analyses, and quality control…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "0e073d99fbddf149a344ed102b2fe69fc32b3b6b03111a28dfdaa4a9842a54a2",
-      "title": "Search Engine Evaluation Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4847226101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Search Engine Evaluation Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly interpret search intent, analyze indexing protocols, and evaluate search rank…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "a3fb00dfda8cc016d9732bc0889f7ba0077c895a6123f07d230266ee2fd6a5c7",
-      "title": "Vocal Audio Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4861115101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Vocal Audio Specialists to provide their expertise for an AI audio model training project. As AI models increasingly generate and interpret human musicality and vocal nuances, their accuracy relies entirely on…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "b022c775781d18f0ba6af5351d2ffed35b45e720c0835bbaf8aa34d054c9467a",
-      "title": "Vocal Audio Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4861116101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Vocal Audio Specialists to provide their expertise for an AI audio model training project. As AI models increasingly generate and interpret human musicality and vocal nuances, their accuracy relies entirely on…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2f4db1757ba38a22079c4b68f32c0ff65d026cb9b399209263445592ff012eec",
-      "title": "Wholesale Trade Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4842762101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Wholesale Trade Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade B2B distribution strategies, inventory management workflows, and…",
-      "published_at": "2026-11-09T18:14:39Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "01827eae9c6a7bf3cd6980f803eacc03f7bca42ebc294a14aaea35bf96ac3a96",
-      "title": "English (Canada) Language Specialist - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4844613101",
-      "location": "Canada",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "teaching"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Are you an English language expert eager to shape the future of AI? Large‑scale language models are evolving from clever chatbots into powerful engines of linguistic discovery. With high‑quality training data, tomorrow’s AI can democratize world‑class…",
-      "published_at": "2026-11-09T18:14:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
 }
