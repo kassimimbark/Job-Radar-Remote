@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:14:25Z",
+  "updated_at": "2026-12-27T20:30:22Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -10,10 +10,10 @@
   ],
   "counts_by_category": {
     "instructional-design": 31,
-    "vacation-teaching": 30,
+    "vacation-teaching": 21,
     "emploi-public-maroc": 7,
-    "ai-data-edtech": 102,
-    "python-web-dev": 130
+    "ai-data-edtech": 105,
+    "python-web-dev": 136
   },
   "categories": [
     {
@@ -38,6 +38,146 @@
     }
   ],
   "jobs": [
+    {
+      "id": "4185ca474173a1458413cab0bcff64b2722ceaf4853f9eb74f8a9726995cda7c",
+      "title": "Senior Value Engineer - Public Sector",
+      "company": "celonis",
+      "link": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "public",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "llm",
+        "pytorch",
+        "tensorflow",
+        "scikit-learn",
+        "rag"
+      ],
+      "tags": [
+        "Value Engineering"
+      ],
+      "source": "Arbeitnow",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning…",
+      "published_at": "2026-12-27T18:55:42Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "d5c7121efa01b60d6ce6962505c832a4814c93d25de3b62d5cbb207dbcda7216",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2026-12-27T18:51:59Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "63d00b3318ed4c11ce643da73d455d1dfdb71e9fac237414d19465ad685eab34",
+      "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+      "company": "Oscar",
+      "link": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Hi, we're Oscar. We're hiring a Senior Software Engineer, Cloud Infrastructure / SRE to join our Engineering team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We…",
+      "published_at": "2026-12-27T16:36:46Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "f289925f693f2ede56b26e05e14822564ab8615d74d9d18c90a9ad0d8dc1faec",
+      "title": "Full Stack Engineer",
+      "company": "3Y Health",
+      "link": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations…",
+      "published_at": "2026-12-27T16:22:54Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "f24d4652e92de8a39fa3de56ff660392dac447f3f75ea248953a71090649bdf6",
+      "title": "AI Engineer",
+      "company": "Makai Labs",
+      "link": "https://jobicy.com/jobs/172190-ai-engineer-10",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior,…",
+      "published_at": "2026-12-27T14:35:57Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "ab2e08ba3553c599fbf9894b4c1e15bf6199b9e39943f357c44b9ee8aa45f52b",
+      "title": "Staff Software Engineer - Revenue Intelligence",
+      "company": "Cloudbeds",
+      "link": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help…",
+      "published_at": "2026-12-27T12:36:20Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
     {
       "id": "2f0c3027bd959c49a783bfc49ce1cfcb13fa31bc7271a1bc5b77e320e9663d16",
       "title": "AI Engineer, Customer Experience",
@@ -5041,6 +5181,105 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "99de0175460e90b0cf97eb2f7d45f7d48a49a2a8d28f248d2d0c7e67a225bf06",
+      "title": "Sr Software Development Engineer",
+      "company": "BeyondTrust",
+      "link": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full stack",
+        "full-stack",
+        "frontend",
+        "backend",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual…",
+      "published_at": "2026-11-29T18:31:47Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "5ee84a0ca2f9691c3d714eaa6e4e062aaed676b59b861d82c1a3c338f9358cc1",
+      "title": "Senior Data Scientist",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our…",
+      "published_at": "2026-11-29T18:31:25Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "a349d6c65cc7edbd08c6497b6c17f62f18c03327f6c4c90951b9b28588172a72",
+      "title": "BIOS Senior/Lead Software Engineer",
+      "company": "Arista Networks",
+      "link": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We…",
+      "published_at": "2026-11-29T12:20:48Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "bc968168ecaa2410673d4df07369af251488083375e96a84eb636fd9ece52ebb",
+      "title": "Expert/Principal Software Engineer",
+      "company": "Arista Networks",
+      "link": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We…",
+      "published_at": "2026-11-29T12:00:48Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
       "id": "252e1a33bf8d5d5b6f28b40f915aee90994de63137344d15f2d8414eb2e60396",
       "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
       "company": "Arista Networks",
@@ -6763,227 +7002,6 @@
       "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Kazakh language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
       "published_at": "2026-11-09T18:14:41Z",
       "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "526a1644b1b8d8adff7817b990375f6d255119e45fdd0c8b08e606a115f51e75",
-      "title": "Language Alignment & Resource Partner (Korean) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927750101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Korean language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ed4cc4906bdc90511f4efe0526553717c4006344da370a225d6424410f4a4860",
-      "title": "Language Alignment & Resource Partner (Lithuanian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927759101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Lithuanian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "584c52716cead2d253005cd47c9eb301994ba3ba3909b6183ee135a028908034",
-      "title": "Language Alignment & Resource Partner (Macedonian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927760101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Macedonian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2d9bfbc0918352771328f52bfe2956a3bf1425dbb67b3cf96f9b4fa41fe0a1c1",
-      "title": "Language Alignment & Resource Partner (Māori) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927761101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Māori language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "da691dc1e0db96da678e1140e83324c8b704fafbd4930e94fd6986cf226dd220",
-      "title": "Language Alignment & Resource Partner (Nepali) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927763101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Nepali language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "395ef38cfeac77d7757f7a8ca792c6e689acd8cac2a17a8a6041a21a69ee3bec",
-      "title": "Language Alignment & Resource Partner (Polish) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927765101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Polish language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ef0129a5b461acdb0f3968252f0049fd7b0d96856f6851c86e5ed3674a0bb542",
-      "title": "Language Alignment & Resource Partner (Punjabi) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927770101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Punjabi language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c7f1d71507177a8f3a478c054b1f39c5ab8d73cc8202a963d1331b84c7e38b55",
-      "title": "Language Alignment & Resource Partner (Serbian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927771101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Serbian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d2024904e50825b87d1c035a8301266c319c52f8fb4f95de641a16db61d8711a",
-      "title": "Video Collection (LATAM) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4916926101",
-      "location": "LATAM - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Creative & Multi-Media"
-      ],
-      "source": "Meridial",
-      "description": "We’re looking for experts in LATAM to record short, first-person videos of everyday manual tasks using a head-mounted smartphone. Tasks include household activities such as cleaning, organizing, and laundry, as well as commercial work if applicable. Main…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "fd08b4f45463ad2a540c084b5d9f465ca4e5f126c92d0de004e033bdc6b8dfd8",
-      "title": "AI Training Generalist (No Prior Experience Needed) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4864005101",
-      "location": "United States of America",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "artificial intelligence",
-        "ai trainer"
-      ],
-      "tags": [
-        "Early Career"
-      ],
-      "source": "Meridial",
-      "description": "We are offering a project-based opportunity for independent contributors who are curious about artificial intelligence and excited to learn how advanced AI models are built, evaluated, and improved. These opportunities may be suitable for people who are…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T12:05:20Z"
     }
   ]
 }

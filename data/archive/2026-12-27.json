@@ -1,15 +1,155 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T15:14:25Z",
-  "total_jobs": 20,
+  "updated_at": "2026-12-27T20:30:22Z",
+  "total_jobs": 31,
   "counts_by_category": {
     "instructional-design": 0,
     "vacation-teaching": 0,
-    "emploi-public-maroc": 3,
-    "ai-data-edtech": 6,
-    "python-web-dev": 11
+    "emploi-public-maroc": 4,
+    "ai-data-edtech": 10,
+    "python-web-dev": 17
   },
   "jobs": [
+    {
+      "id": "4185ca474173a1458413cab0bcff64b2722ceaf4853f9eb74f8a9726995cda7c",
+      "title": "Senior Value Engineer - Public Sector",
+      "company": "celonis",
+      "link": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "public",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "llm",
+        "pytorch",
+        "tensorflow",
+        "scikit-learn",
+        "rag"
+      ],
+      "tags": [
+        "Value Engineering"
+      ],
+      "source": "Arbeitnow",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning…",
+      "published_at": "2026-12-27T18:55:42Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "d5c7121efa01b60d6ce6962505c832a4814c93d25de3b62d5cbb207dbcda7216",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2026-12-27T18:51:59Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "63d00b3318ed4c11ce643da73d455d1dfdb71e9fac237414d19465ad685eab34",
+      "title": "Senior Software Engineer, Cloud Infrastructure / SRE",
+      "company": "Oscar",
+      "link": "https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Hi, we're Oscar. We're hiring a Senior Software Engineer, Cloud Infrastructure / SRE to join our Engineering team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We…",
+      "published_at": "2026-12-27T16:36:46Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "f289925f693f2ede56b26e05e14822564ab8615d74d9d18c90a9ad0d8dc1faec",
+      "title": "Full Stack Engineer",
+      "company": "3Y Health",
+      "link": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations…",
+      "published_at": "2026-12-27T16:22:54Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "f24d4652e92de8a39fa3de56ff660392dac447f3f75ea248953a71090649bdf6",
+      "title": "AI Engineer",
+      "company": "Makai Labs",
+      "link": "https://jobicy.com/jobs/172190-ai-engineer-10",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior,…",
+      "published_at": "2026-12-27T14:35:57Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "ab2e08ba3553c599fbf9894b4c1e15bf6199b9e39943f357c44b9ee8aa45f52b",
+      "title": "Staff Software Engineer - Revenue Intelligence",
+      "company": "Cloudbeds",
+      "link": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help…",
+      "published_at": "2026-12-27T12:36:20Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
     {
       "id": "2f0c3027bd959c49a783bfc49ce1cfcb13fa31bc7271a1bc5b77e320e9663d16",
       "title": "AI Engineer, Customer Experience",
@@ -346,6 +486,129 @@
       "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive…",
       "published_at": "2026-12-26T00:00:04Z",
       "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "99de0175460e90b0cf97eb2f7d45f7d48a49a2a8d28f248d2d0c7e67a225bf06",
+      "title": "Sr Software Development Engineer",
+      "company": "BeyondTrust",
+      "link": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full stack",
+        "full-stack",
+        "frontend",
+        "backend",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual…",
+      "published_at": "2026-11-29T18:31:47Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "5ee84a0ca2f9691c3d714eaa6e4e062aaed676b59b861d82c1a3c338f9358cc1",
+      "title": "Senior Data Scientist",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our…",
+      "published_at": "2026-11-29T18:31:25Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "223b48fbe8c6fa75182ae6989845ff99f5f1c52813c5c9e7a0ca8a04eeb6f6ec",
+      "title": "Senior Applied Scientist",
+      "company": "Upstart",
+      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-applied-scientist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "python",
+        "machine learning",
+        "deep learning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
+      "published_at": "2026-11-29T18:30:56Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "a349d6c65cc7edbd08c6497b6c17f62f18c03327f6c4c90951b9b28588172a72",
+      "title": "BIOS Senior/Lead Software Engineer",
+      "company": "Arista Networks",
+      "link": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We…",
+      "published_at": "2026-11-29T12:20:48Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
+    },
+    {
+      "id": "bc968168ecaa2410673d4df07369af251488083375e96a84eb636fd9ece52ebb",
+      "title": "Expert/Principal Software Engineer",
+      "company": "Arista Networks",
+      "link": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We…",
+      "published_at": "2026-11-29T12:00:48Z",
+      "fetched_at": "2026-12-27T20:30:22Z"
     },
     {
       "id": "252e1a33bf8d5d5b6f28b40f915aee90994de63137344d15f2d8414eb2e60396",
