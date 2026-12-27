@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:21:08Z",
+  "updated_at": "2026-12-27T15:14:25Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -10,10 +10,10 @@
   ],
   "counts_by_category": {
     "instructional-design": 31,
-    "vacation-teaching": 37,
+    "vacation-teaching": 30,
     "emploi-public-maroc": 7,
-    "ai-data-edtech": 98,
-    "python-web-dev": 127
+    "ai-data-edtech": 102,
+    "python-web-dev": 130
   },
   "categories": [
     {
@@ -38,6 +38,28 @@
     }
   ],
   "jobs": [
+    {
+      "id": "2f0c3027bd959c49a783bfc49ce1cfcb13fa31bc7271a1bc5b77e320e9663d16",
+      "title": "AI Engineer, Customer Experience",
+      "company": "Boulevard",
+      "link": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our…",
+      "published_at": "2026-12-27T11:30:51Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
     {
       "id": "713b92282cc60b04c94c7fe1f1d29befc5e2c591c8978847ffc7b59aae14b1d9",
       "title": "Staff Software Engineer, Performance- Weights & Biases",
@@ -5019,6 +5041,151 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "252e1a33bf8d5d5b6f28b40f915aee90994de63137344d15f2d8414eb2e60396",
+      "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
+      "company": "Arista Networks",
+      "link": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We…",
+      "published_at": "2026-11-29T11:40:48Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
+      "id": "69a40492a4ade2d22b158a744d2fd7991a80ba73adf8da04879d7d9ba803687b",
+      "title": "Head of Machine Learning",
+      "company": "Playlab",
+      "link": "https://weworkremotely.com/remote-jobs/playlab-head-of-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "pytorch",
+        "fine-tuning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States URL: https://www.playlab.ai About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to…",
+      "published_at": "2026-11-29T09:00:54Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
+      "id": "c1c9955553becc620126567e95c48935fc5ee5a94585758f99fed144aac50f77",
+      "title": "Platform Security Engineer",
+      "company": "Glean",
+      "link": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI…",
+      "published_at": "2026-11-29T06:03:03Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
+      "id": "b118a48271bba0e0984d36f78829802b47843d6e1d8470f2431e142fb25b94d0",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "company": "Airbnb",
+      "link": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every…",
+      "published_at": "2026-11-29T06:03:03Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
+      "id": "724f321b9603681188e4a523f5764bbb777de7d50355616dc6884915d4285461",
+      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
+      "company": "Airbnb",
+      "link": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "deep learning",
+        "llm",
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every…",
+      "published_at": "2026-11-29T06:02:58Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
+      "id": "923b3c0481817966d0e3728f5fbbca5932c14daefa26d72abfb30cc0da834e8f",
+      "title": "Machine Learning Engineer (L3)",
+      "company": "Twilio",
+      "link": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "llm"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft…",
+      "published_at": "2026-11-29T06:02:32Z",
+      "fetched_at": "2026-12-27T15:14:25Z"
+    },
+    {
       "id": "649a4a806929b91b78951c6292f7a773138f0237f8441c13deb8c3765d830181",
       "title": "Software Engineer II, EPD Ads",
       "company": "Pinterest",
@@ -6817,162 +6984,6 @@
       "description": "We are offering a project-based opportunity for independent contributors who are curious about artificial intelligence and excited to learn how advanced AI models are built, evaluated, and improved. These opportunities may be suitable for people who are…",
       "published_at": "2026-11-09T18:14:40Z",
       "fetched_at": "2026-12-25T12:05:20Z"
-    },
-    {
-      "id": "d93cfa651108b5499e5e772ad285c865b556a752fdcd5881509d3fa9c3f6369e",
-      "title": "Business Owners - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4864072101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Business Owners across the food, lodging, service, and shopping sectors to provide their practical expertise for an AI benchmark evaluation and product feedback project. As AI models and digital commerce platforms…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "adbe382a24ac7638cc0b904a7216d4981006c2063ed9a26e5d8d3fd8b7541472",
-      "title": "Business Owners - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4868455101",
-      "location": "Indonesia",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Business Owners across the food, lodging, service, and shopping sectors to provide their practical expertise for an AI benchmark evaluation and product feedback project. As AI models and digital commerce platforms…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "fe9a5c5b4266821a2055bc90803dbfc72bf53ff96643551c75ba63701ddb8a5d",
-      "title": "Indian Language Fluency Instructors - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4900472101",
-      "location": "India",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer",
-        "instructor",
-        "teaching"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Fluency Coaches and Vocational Instructors for an AI benchmark evaluation project. As AI models increasingly support unstructured, conversational language learning for career and higher education…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8eee0bc06231c8874028ecb5c592620a295148b2f5a03b39f3976589b881b95d",
-      "title": "Language Alignment & Resource Partner (Arabic) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4867028101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Arabic&nbsp;language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d5d16144ead3e929765c1e26b18c26e6a374a1adcea981e124d346b487a41515",
-      "title": "Language Alignment & Resource Partner (Azerbaijani) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4867041101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Azerbaijani&nbsp;language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9fbfcc8cbfde391ee301d65f9cc3738839ba6c38ad51f1c56135b498838da173",
-      "title": "Language Alignment & Resource Partner (Estonian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4867020101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Estonian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "e4959c79690ad7896c84208bed29b469e4a91897f6a05edba1dd27a66de13e89",
-      "title": "Language Alignment & Resource Partner (Haitian Creole) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4874069101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Haitian Creole language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:40Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
 }
