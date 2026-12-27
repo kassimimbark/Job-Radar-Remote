@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T05:21:08Z",
+  "total_jobs": 13,
+  "counts_by_category": {
+    "instructional-design": 0,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 3,
+    "ai-data-edtech": 2,
+    "python-web-dev": 8
+  },
+  "jobs": [
+    {
+      "id": "713b92282cc60b04c94c7fe1f1d29befc5e2c591c8978847ffc7b59aae14b1d9",
+      "title": "Staff Software Engineer, Performance- Weights & Biases",
+      "company": "CoreWeave",
+      "link": "https://jobicy.com/jobs/172040-staff-software-engineer-performance-weights-biases-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global…",
+      "published_at": "2026-12-27T01:31:35Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "6f70b750ff712095dc707e081d82ca6f69ecb3064055573a511e59c6031a981d",
+      "title": "Software Engineer",
+      "company": "PolicyMe",
+      "link": "https://jobicy.com/jobs/172036-software-engineer-22",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Overview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that.…",
+      "published_at": "2026-12-27T01:31:06Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "beee490752d1caa916e66d14f6deb87d6876c30a41bd541a2d0e5cb5f7a50df1",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "location": "Remote job",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "data scientist",
+        "data science",
+        "pytorch",
+        "fine-tuning"
+      ],
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we…",
+      "published_at": "2026-12-27T00:51:46Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "0634ac54dda938b05ed8b23fa67482fcc651bbea186df1a2b024111498cc8589",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2026-12-27T00:51:44Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "21f678ff49cf886d24db3aeb965197edee34cb07f1f48989a5962ec3b2237369",
+      "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+      "company": "Oowlish Technology",
+      "link": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2",
+      "location": "Argentina,  Brazil",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients…",
+      "published_at": "2026-12-27T00:38:13Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "27ed6df89b72abe4a0e1d707d11304cc231aa4c7bfb6d3b361b52eb75027a3f8",
+      "title": "Senior Data Analyst (Customer Success Operations)",
+      "company": "Docplanner",
+      "link": "https://jobicy.com/jobs/172025-senior-data-analyst-customer-success-operations-2",
+      "location": "Spain",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "data analyst"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Company Description At Docplanner Group, we’re on a mission to help people live longer, healthier lives. As the world’s largest healthcare platform, each month, we connect 24 million patients with 280k doctors across 13 countries (through brands like…",
+      "published_at": "2026-12-27T00:38:10Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "4b2bdfd802952fe3a9b52624fe01d1b53ca76d6253551ace0c57e58722a4f743",
+      "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
+      "company": "Docplanner",
+      "link": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "nlp",
+        "natural language processing",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "How You'll Contribute As a Freelance Spanish Data Annotation Specialist at Docplanner, your main focus will be preparing and curating linguistically and medically oriented datasets in Spanish to power our machine learning and natural language processing…",
+      "published_at": "2026-12-27T00:37:45Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "44a32e76b287a1fe88b02d3d00577725ed4f22e65f86c57e0918ec2b711e77b0",
+      "title": "Full Stack Web Engineer (Python & React)",
+      "company": "Oowlish Technology",
+      "link": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "location": "Argentina,  Brazil,  Mexico",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full stack",
+        "react"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients…",
+      "published_at": "2026-12-27T00:37:20Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "bb72758a4bb91c5777bce7c7f735d258158d9c9f78c0478cbdc9124ef011209f",
+      "title": "Machine Learning PhD Intern, Economics",
+      "company": "Instacart",
+      "link": "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery,…",
+      "published_at": "2026-12-26T23:31:50Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "6b1aac09adea6f4d75b71cce810f4e2a7571af63ae96a98373746ad4b08e56f8",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "link": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "description": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world…",
+      "published_at": "2026-12-26T21:40:12Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "2b7da1706e7218a1662e8004ed30e3f0a9fa675017a11b8ca272ae3e17071d02",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "frontend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "devops"
+      ],
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the…",
+      "published_at": "2026-12-26T01:00:22Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "70cb496cd6cedb00d0fc6b9be2bfdf43afacc20fb263dccf4bd431cf06ad0f00",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "link": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "location": "Worldwide",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "product"
+      ],
+      "source": "RemoteOK",
+      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a…",
+      "published_at": "2026-12-26T00:00:21Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    },
+    {
+      "id": "e29f84a87856ae88c869c1afab64039815192042d5a81c505193ec2a16dad438",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "link": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "frontend",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec"
+      ],
+      "source": "RemoteOK",
+      "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive…",
+      "published_at": "2026-12-26T00:00:04Z",
+      "fetched_at": "2026-12-27T05:21:08Z"
+    }
+  ]
+}
