@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T05:51:12Z",
+  "total_jobs": 4,
+  "counts_by_category": {
+    "instructional-design": 0,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 0,
+    "ai-data-edtech": 0,
+    "python-web-dev": 4
+  },
+  "jobs": [
+    {
+      "id": "be12159e7174c80ceb9d6cef13cae4fcf50e474f0181237b6fef941aa6705157",
+      "title": "Senior Software Engineer, Product Engineering (Full Stack)",
+      "company": "ClassDojo",
+      "link": "https://jobicy.com/jobs/172355-senior-software-engineer-product-engineering-full-stack",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use…",
+      "published_at": "2026-12-28T02:47:15Z",
+      "fetched_at": "2026-12-28T05:51:12Z"
+    },
+    {
+      "id": "ac5413e2fd74ea17054cfe809cd70e415aba0d9aa1455b55a9d33ef5e1ec6967",
+      "title": "Senior Software Engineer, Developer Experience & AI Platform team",
+      "company": "ClassDojo",
+      "link": "https://jobicy.com/jobs/172347-senior-software-engineer-developer-experience-ai-platform-team-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "ClassDojo's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use…",
+      "published_at": "2026-12-28T02:46:42Z",
+      "fetched_at": "2026-12-28T05:51:12Z"
+    },
+    {
+      "id": "fc2030326e7d48f2382b0d1783a565b5ccf421935964c1c03131e59f59ff2ae7",
+      "title": "Software Engineer, Security Observability",
+      "company": "OpenAI",
+      "link": "https://jobicy.com/jobs/172332-software-engineer-security-observability-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Cybersecurity"
+      ],
+      "source": "Jobicy",
+      "description": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are…",
+      "published_at": "2026-12-28T00:46:35Z",
+      "fetched_at": "2026-12-28T05:51:12Z"
+    },
+    {
+      "id": "3f6e96595f38e7b2fd345c841d453a3c3aa4ee746a77741c63d375787460a9a4",
+      "title": "Senior Software Engineer",
+      "company": "DataGrail",
+      "link": "https://jobicy.com/jobs/172315-senior-software-engineer-46",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate…",
+      "published_at": "2026-12-28T00:02:35Z",
+      "fetched_at": "2026-12-28T05:51:12Z"
+    }
+  ]
+}
