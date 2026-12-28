@@ -1,15 +1,333 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T05:51:12Z",
-  "total_jobs": 4,
+  "updated_at": "2026-12-28T18:51:04Z",
+  "total_jobs": 20,
   "counts_by_category": {
-    "instructional-design": 0,
-    "vacation-teaching": 0,
-    "emploi-public-maroc": 0,
-    "ai-data-edtech": 0,
-    "python-web-dev": 4
+    "instructional-design": 1,
+    "vacation-teaching": 1,
+    "emploi-public-maroc": 3,
+    "ai-data-edtech": 2,
+    "python-web-dev": 13
   },
   "jobs": [
+    {
+      "id": "a9f4145dabc294e17d2354a72c3d2e801d3ac8d65fc74488d5544b90af4255d1",
+      "title": "AI QA Architect / AI Test Automation Lead",
+      "company": "System One",
+      "link": "https://weworkremotely.com/remote-jobs/system-one-ai-qa-architect-ai-test-automation-lead?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm",
+        "genai",
+        "rag"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Nashville, Tennessee Job Description Job Description AI QA Architect / AI Test Automation Lead – Contract (Remote) Job Summary Our direct client is building an AI Factory deploying AI solutions across business operations, decision intelligence,…",
+      "published_at": "2026-12-28T16:05:27Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "326ff37b60a3981fbbb17cb7696af9e124636633ee882f88f3a774da8c6bfa4d",
+      "title": "Quality Assurance Automation Engineer",
+      "company": "System One",
+      "link": "https://weworkremotely.com/remote-jobs/system-one-quality-assurance-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "django",
+        "javascript",
+        "typescript",
+        "vue.js"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: McLean, Virginia Job Description Job Description Job Title: Quality Assurance Automation Engineer Work Model: Remote Security Clearance: Public Trust Responsibilities Develop, maintain, and execute automated test scripts to validate application…",
+      "published_at": "2026-12-28T16:04:10Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "b4a0f7b32718be7c4b8dd61022ed2e8b72843ee64009b1f9d556574bee34087d",
+      "title": "Machine Learning Engineer, Robotics",
+      "company": "Path Robotics",
+      "link": "https://jobicy.com/jobs/172519-machine-learning-engineer-robotics-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build the Path Forward At Path Robotics, we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond…",
+      "published_at": "2026-12-28T15:41:45Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "1415b5ec1f9702a14a86f71564fce39fbd0703571a02f210785fbff11565c622",
+      "title": "Forward Deployed Software Engineer",
+      "company": "webAI",
+      "link": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data…",
+      "published_at": "2026-12-28T15:41:19Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "e54f1af17f216413c70be4a8ea7504bb20d156bec885bec6abf5165ccc6da6dd",
+      "title": "Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)",
+      "company": "Life360",
+      "link": "https://jobicy.com/jobs/172506-senior-software-engineer-ii-mobile-revenue-experiences-ai-native",
+      "location": "Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services,…",
+      "published_at": "2026-12-28T15:32:57Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "f7361887698b8cd10ebd5012360cf769aad0d908195baf99bdc1ba8e0cda0831",
+      "title": "Software Engineer",
+      "company": "Quest Analytics",
+      "link": "https://jobicy.com/jobs/172504-software-engineer-23",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Quest Analytics®, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We’re searching for a Software Engineer to help us build and scale our platform. You’ll own the features you build, from first…",
+      "published_at": "2026-12-28T15:32:53Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "abe8e853ac4e93d1c477bb0cb558e5bfb48ee67342adc3a237403a76223987a5",
+      "title": "Principal, Product Learning & Development",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172497-principal-product-learning-development",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "instructional-design",
+      "category_label": "Instructional Design & E-learning",
+      "matched_keywords": [
+        "e-learning",
+        "learning & development"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:22:16Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "bfaebe4909cfe51e1a1211da35b7342af05adcd9eae600dad735615fdde2af64",
+      "title": "Machine Learning Engineer L3",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172492-machine-learning-engineer-l3",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:21:47Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "82af562d9d8539ce51458f55c9c8423020c708f20fdb650cfc31982455930bd1",
+      "title": "Principal Software Engineer, Release Engineering",
+      "company": "HubSpot",
+      "link": "https://jobicy.com/jobs/172491-principal-software-engineer-release-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "POS-32873 About the Team HubSpot's Developer Acceleration group empowers over 2,000 engineers to build, test, and deploy their code at scale. The release engineering team owns the full delivery pipeline — from pull request to production — and is responsible…",
+      "published_at": "2026-12-28T13:21:45Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "2595aac07f4560902057e16a39ee4996ef02fc0074a1a283ae1bd53547435f07",
+      "title": "Machine Learning Engineer L2",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172490-machine-learning-engineer-l2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:21:44Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "163a5ab925651662fab6470bc15557810646dbb3e1f0939798dde3d7e174a1d9",
+      "title": "Field Customer/Tech Training Instructor",
+      "company": "Lightspeed DMS",
+      "link": "https://jobicy.com/jobs/172488-field-customer-tech-training-instructor-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "instructor"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Company Overview: Lightspeed is the leading provider of cloud-based software for dealerships, serving the Powersport, Marine, RV, Trailer, and Golf Car industries adding hundreds of dealerships to the Lightspeed community each year. Lightspeed’s Dealer…",
+      "published_at": "2026-12-28T13:21:41Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "bbdd586ae86577a853234ccb95946e094d795b0374e00b024f60fa89a5baa3b4",
+      "title": "Principal Software Engineer- Observability",
+      "company": "HubSpot",
+      "link": "https://jobicy.com/jobs/172487-principal-software-engineer-observability",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "POS-5690 About the Team The Observability team owns the internal platform that gives every HubSpot engineer real visibility into how their systems behave in production. We build and operate the distributed tracing, metrics, alerting, and logging…",
+      "published_at": "2026-12-28T13:21:39Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "ae00f87414a605d6dd5293b64047a3646e74c695e46e4293d2f012d8d38a995f",
+      "title": "Staff Software Engineer - Web",
+      "company": "Renewed Vision",
+      "link": "https://jobicy.com/jobs/172479-staff-software-engineer-web",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Renewed Vision For more than 25 years, Renewed Vision has built software that powers live experiences around the world. Our products, including ProPresenter, are used in worship services, broadcasts, corporate events, and sports venues. We're a mostly…",
+      "published_at": "2026-12-28T13:17:14Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "b69b4ddf0f0d6a8225fe7c70e17abff10a4bd742de08e20105a7eb636a459093",
+      "title": "AI Engineer (m/w/d)",
+      "company": "Presales Unleashed GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+      "location": "Berlin",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "ai engineer"
+      ],
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "source": "Arbeitnow",
+      "description": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches…",
+      "published_at": "2026-12-28T10:30:39Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
     {
       "id": "be12159e7174c80ceb9d6cef13cae4fcf50e474f0181237b6fef941aa6705157",
       "title": "Senior Software Engineer, Product Engineering (Full Stack)",
@@ -98,6 +416,58 @@
       "description": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate…",
       "published_at": "2026-12-28T00:02:35Z",
       "fetched_at": "2026-12-28T05:51:12Z"
+    },
+    {
+      "id": "6e8516ac31993a1d39ba70f1d1b072787e83b46ed48e05802cbc6cf080fb59dd",
+      "title": "Senior Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers…",
+      "published_at": "2026-11-30T06:02:17Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "d060fb9eafb41a40950633d380a55cbab3ba7d76429e6f196663a092938d08b3",
+      "title": "Senior Backend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "frontend",
+        "backend",
+        "back-end",
+        "typescript"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
+      "published_at": "2026-11-30T06:00:56Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:51:12Z",
+  "updated_at": "2026-12-28T18:51:04Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -10,11 +10,11 @@
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 31,
-    "vacation-teaching": 17,
-    "emploi-public-maroc": 7,
+    "instructional-design": 32,
+    "vacation-teaching": 4,
+    "emploi-public-maroc": 10,
     "ai-data-edtech": 105,
-    "python-web-dev": 140
+    "python-web-dev": 149
   },
   "categories": [
     {
@@ -39,6 +39,324 @@
     }
   ],
   "jobs": [
+    {
+      "id": "a9f4145dabc294e17d2354a72c3d2e801d3ac8d65fc74488d5544b90af4255d1",
+      "title": "AI QA Architect / AI Test Automation Lead",
+      "company": "System One",
+      "link": "https://weworkremotely.com/remote-jobs/system-one-ai-qa-architect-ai-test-automation-lead?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm",
+        "genai",
+        "rag"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Nashville, Tennessee Job Description Job Description AI QA Architect / AI Test Automation Lead – Contract (Remote) Job Summary Our direct client is building an AI Factory deploying AI solutions across business operations, decision intelligence,…",
+      "published_at": "2026-12-28T16:05:27Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "326ff37b60a3981fbbb17cb7696af9e124636633ee882f88f3a774da8c6bfa4d",
+      "title": "Quality Assurance Automation Engineer",
+      "company": "System One",
+      "link": "https://weworkremotely.com/remote-jobs/system-one-quality-assurance-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "django",
+        "javascript",
+        "typescript",
+        "vue.js"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: McLean, Virginia Job Description Job Description Job Title: Quality Assurance Automation Engineer Work Model: Remote Security Clearance: Public Trust Responsibilities Develop, maintain, and execute automated test scripts to validate application…",
+      "published_at": "2026-12-28T16:04:10Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "b4a0f7b32718be7c4b8dd61022ed2e8b72843ee64009b1f9d556574bee34087d",
+      "title": "Machine Learning Engineer, Robotics",
+      "company": "Path Robotics",
+      "link": "https://jobicy.com/jobs/172519-machine-learning-engineer-robotics-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build the Path Forward At Path Robotics, we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond…",
+      "published_at": "2026-12-28T15:41:45Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "1415b5ec1f9702a14a86f71564fce39fbd0703571a02f210785fbff11565c622",
+      "title": "Forward Deployed Software Engineer",
+      "company": "webAI",
+      "link": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data…",
+      "published_at": "2026-12-28T15:41:19Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "e54f1af17f216413c70be4a8ea7504bb20d156bec885bec6abf5165ccc6da6dd",
+      "title": "Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)",
+      "company": "Life360",
+      "link": "https://jobicy.com/jobs/172506-senior-software-engineer-ii-mobile-revenue-experiences-ai-native",
+      "location": "Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services,…",
+      "published_at": "2026-12-28T15:32:57Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "f7361887698b8cd10ebd5012360cf769aad0d908195baf99bdc1ba8e0cda0831",
+      "title": "Software Engineer",
+      "company": "Quest Analytics",
+      "link": "https://jobicy.com/jobs/172504-software-engineer-23",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Quest Analytics®, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We’re searching for a Software Engineer to help us build and scale our platform. You’ll own the features you build, from first…",
+      "published_at": "2026-12-28T15:32:53Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "abe8e853ac4e93d1c477bb0cb558e5bfb48ee67342adc3a237403a76223987a5",
+      "title": "Principal, Product Learning & Development",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172497-principal-product-learning-development",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "instructional-design",
+      "category_label": "Instructional Design & E-learning",
+      "matched_keywords": [
+        "e-learning",
+        "learning & development"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:22:16Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "bfaebe4909cfe51e1a1211da35b7342af05adcd9eae600dad735615fdde2af64",
+      "title": "Machine Learning Engineer L3",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172492-machine-learning-engineer-l3",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "machine learning"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:21:47Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "82af562d9d8539ce51458f55c9c8423020c708f20fdb650cfc31982455930bd1",
+      "title": "Principal Software Engineer, Release Engineering",
+      "company": "HubSpot",
+      "link": "https://jobicy.com/jobs/172491-principal-software-engineer-release-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "POS-32873 About the Team HubSpot's Developer Acceleration group empowers over 2,000 engineers to build, test, and deploy their code at scale. The release engineering team owns the full delivery pipeline — from pull request to production — and is responsible…",
+      "published_at": "2026-12-28T13:21:45Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "2595aac07f4560902057e16a39ee4996ef02fc0074a1a283ae1bd53547435f07",
+      "title": "Machine Learning Engineer L2",
+      "company": "Twilio",
+      "link": "https://jobicy.com/jobs/172490-machine-learning-engineer-l2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer…",
+      "published_at": "2026-12-28T13:21:44Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "163a5ab925651662fab6470bc15557810646dbb3e1f0939798dde3d7e174a1d9",
+      "title": "Field Customer/Tech Training Instructor",
+      "company": "Lightspeed DMS",
+      "link": "https://jobicy.com/jobs/172488-field-customer-tech-training-instructor-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "instructor"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Company Overview: Lightspeed is the leading provider of cloud-based software for dealerships, serving the Powersport, Marine, RV, Trailer, and Golf Car industries adding hundreds of dealerships to the Lightspeed community each year. Lightspeed’s Dealer…",
+      "published_at": "2026-12-28T13:21:41Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "bbdd586ae86577a853234ccb95946e094d795b0374e00b024f60fa89a5baa3b4",
+      "title": "Principal Software Engineer- Observability",
+      "company": "HubSpot",
+      "link": "https://jobicy.com/jobs/172487-principal-software-engineer-observability",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "POS-5690 About the Team The Observability team owns the internal platform that gives every HubSpot engineer real visibility into how their systems behave in production. We build and operate the distributed tracing, metrics, alerting, and logging…",
+      "published_at": "2026-12-28T13:21:39Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "ae00f87414a605d6dd5293b64047a3646e74c695e46e4293d2f012d8d38a995f",
+      "title": "Staff Software Engineer - Web",
+      "company": "Renewed Vision",
+      "link": "https://jobicy.com/jobs/172479-staff-software-engineer-web",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Renewed Vision For more than 25 years, Renewed Vision has built software that powers live experiences around the world. Our products, including ProPresenter, are used in worship services, broadcasts, corporate events, and sports venues. We're a mostly…",
+      "published_at": "2026-12-28T13:17:14Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "b69b4ddf0f0d6a8225fe7c70e17abff10a4bd742de08e20105a7eb636a459093",
+      "title": "AI Engineer (m/w/d)",
+      "company": "Presales Unleashed GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+      "location": "Berlin",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "ai engineer"
+      ],
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "source": "Arbeitnow",
+      "description": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches…",
+      "published_at": "2026-12-28T10:30:39Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
     {
       "id": "be12159e7174c80ceb9d6cef13cae4fcf50e474f0181237b6fef941aa6705157",
       "title": "Senior Software Engineer, Product Engineering (Full Stack)",
@@ -5239,6 +5557,58 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "6e8516ac31993a1d39ba70f1d1b072787e83b46ed48e05802cbc6cf080fb59dd",
+      "title": "Senior Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers…",
+      "published_at": "2026-11-30T06:02:17Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
+      "id": "d060fb9eafb41a40950633d380a55cbab3ba7d76429e6f196663a092938d08b3",
+      "title": "Senior Backend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "frontend",
+        "backend",
+        "back-end",
+        "typescript"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
+      "published_at": "2026-11-30T06:00:56Z",
+      "fetched_at": "2026-12-28T18:51:04Z"
+    },
+    {
       "id": "7c1a6b86a8c00ca381a3ffb05470b326fc78714643042c94022abd1d27273011",
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
@@ -6649,360 +7019,6 @@
       "source": "Remotive",
       "description": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with…",
       "published_at": "2026-11-24T10:31:32Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "20258dc203c97616aa654b43e4c73a077b10b9e7963804a4904385aa708232b2",
-      "title": "SMB AI Power User — Competitive Evaluations",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4982004101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "Business & Professions"
-      ],
-      "source": "Meridial",
-      "description": "MERIDIAL SMB AI Power User — Competitive Evaluations Company Meridial Location Remote&nbsp; Engagement Type Independent Contractor About Meridial Meridial places skilled, remote-first professionals into high-trust, high-precision operational opportunities…",
-      "published_at": "2026-11-09T18:14:43Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "06200dc3e6b4e1e30c007d7ee27b1b27c2bfb93909e1c5113e039ceef1b6dec7",
-      "title": "AI-Assisted Developer Workflows (Trace) AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969250101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "roject Overview &nbsp; We are sourcing experienced technical specialists in AI-Assisted Developer Workflows to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "95843e898f3d325dc04f3d37a7068bd96ad33a546fcea2716b48162d57632dd6",
-      "title": "AWS Serverless & IaC AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969253101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview &nbsp; We are sourcing experienced technical specialists in AWS Serverless and Infrastructure as Code to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "765c3120a4046135151d663b56aa38980707487ace1fc894f0f8332c6511ce87",
-      "title": "AWS Trainium/NKI (TRN) AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969246101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview &nbsp; We are sourcing experienced technical specialists in AWS Trainium and Neuron Kernel Interface (NKI) to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8aacbaaa5e8a0e7e11a9a4bd4cbf828fa58bc968cfc7114baba11ce80abaacf7",
-      "title": "CVE & Application Security AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969255101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview &nbsp; We are sourcing experienced technical specialists in CVE and Application Security to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "4e97a9e38be66631e0cb69886469e5b7cff6dc8d243e49177e6e3f1c84aa264a",
-      "title": "GPU Kernels AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969249101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview &nbsp; We are sourcing experienced technical specialists in GPU Kernels to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically rigorous,…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ba99b907fccd0ffa4d3db890f126bd07ed1f954899a746bf03730fe0f89c1b2c",
-      "title": "Kubernetes AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969213101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sorcing experienced technical specialists in Kubernetes to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically rigorous, practical, and…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "5c8e6196bb31b844d15a3aba691a2012b2a93244e931f50b6d894381b3a7dc01",
-      "title": "Language Alignment & Resource Partner (Belarusian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927737101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "&nbsp; Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Belarusian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "3ae9aafb02556ed77d6dc51c6ff50c11035f5c0c02326f0d96b7cb97e2d29880",
-      "title": "Language Alignment & Resource Partner (Latvian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927751101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Latvian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "13ec92fed008e9463e2fc078c7ba24fff32198cff99999efdf2fc9d9efeab3a1",
-      "title": "Language Alignment & Resource Partner (Norwegian) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927764101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Norwegian language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "7e2ef4aef04ed544dae61e037fb7de55f6a31b0e346e519de985e881f1556156",
-      "title": "Machine Learning (ML) AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969254101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "pytorch",
-        "tensorflow"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "&lt;&lt; Insert Job Description Here&gt;&gt; Project Overview &nbsp; We are sourcing experienced technical specialists in Machine Learning to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "b87e684d9f261db32ffff42e18b03d329389fc193ce363163143f144f3da2d60",
-      "title": "SWE-Bench AI Task Auditor - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4969230101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview &nbsp; We are sourcing experienced technical specialists in Software Engineering (SWE-Bench) to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are…",
-      "published_at": "2026-11-09T18:14:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "f632b630415abdc954595e8f2aa4c33e1984f7edace0213ee83db7ddb9869494",
-      "title": "Language Alignment & Resource Partner (Amharic) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927773101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Amharic language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver human-like…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "0c2a3ddf000f3ff91ddb18c45989eeffad38c14c2c511948ce657c913f8210ab",
-      "title": "Language Alignment & Resource Partner (Brazilian Portuguese) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927768101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Brazilian Portuguese language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ca7f5bbb3b5c124c593ef67fde155e01a827b8c601ac3933c2d6925db38ebaba",
-      "title": "Language Alignment & Resource Partner (Canadian French) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927742101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "&nbsp; Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Canadian French language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and…",
-      "published_at": "2026-11-09T18:14:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "9bbf3e14a518eda22c7905728117b49c4921e5f0b56f1d1e433170a3f35b2cbd",
-      "title": "Language Alignment & Resource Partner (Catalan) - Freelance AI Trainer Project",
-      "company": "Meridial",
-      "link": "https://job-boards.eu.greenhouse.io/agency/jobs/4927738101",
-      "location": "World Wide - Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "vacation-teaching",
-      "category_label": "Vacation & Formation IA",
-      "matched_keywords": [
-        "ai trainer"
-      ],
-      "tags": [
-        "Language & Linguistics"
-      ],
-      "source": "Meridial",
-      "description": "&nbsp; Project Overview We are sourcing independent Language Alignment &amp; Resource Partners (LARPs) to provide native-level Catalan language vetting and QA for a specialized AI data project. As AI systems strive to reflect real-world usage and deliver…",
-      "published_at": "2026-11-09T18:14:41Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
