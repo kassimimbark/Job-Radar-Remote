@@ -1,15 +1,201 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T12:15:13Z",
-  "total_jobs": 23,
+  "updated_at": "2026-12-29T22:07:03Z",
+  "total_jobs": 39,
   "counts_by_category": {
     "instructional-design": 0,
     "vacation-teaching": 0,
-    "emploi-public-maroc": 1,
-    "ai-data-edtech": 8,
-    "python-web-dev": 14
+    "emploi-public-maroc": 2,
+    "ai-data-edtech": 10,
+    "python-web-dev": 27
   },
   "jobs": [
+    {
+      "id": "7bee642e162c154907861b91c833646201510e0639ded773b410c68ed5dfc0fd",
+      "title": "Senior Software Engineer",
+      "company": "Convera",
+      "link": "https://jobicy.com/jobs/173223-senior-software-engineer",
+      "location": "APAC",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and…",
+      "published_at": "2026-12-29T19:06:33Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "8ac061b3c6c0e339e3622c7ac10a6a0a4daf65e5382dadd7780f7c4b790a6a3a",
+      "title": "Full Stack Software Engineer",
+      "company": "BetterHelp",
+      "link": "https://jobicy.com/jobs/173216-full-stack-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who are we and why should you join us? BetterHelp is on a mission to champion the well-being in all of us and make mental healthcare more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and…",
+      "published_at": "2026-12-29T19:05:49Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "dfaad32aae8a9d1c7ab9f43fa3bcbe3b60ed2a0675640f900b83000106481a20",
+      "title": "Staff Software Developer",
+      "company": "Neo Financial",
+      "link": "https://jobicy.com/jobs/173213-staff-software-developer",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software developer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Neo, we stand for the 99% of Canadians—more than 30 million people who deserve reliable access to fair credit and real financial progress. Life at a high-velocity, AI-enabled fintech isn’t for everyone. We move with urgency, sweat the small edges, and…",
+      "published_at": "2026-12-29T19:05:45Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "68389769eaead4e1e5fb8c959e3d14a42d291c83c053d83a0b36a293ba304034",
+      "title": "Fullstack Python Developer - freelance",
+      "company": "Lingaro",
+      "link": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+      "location": "Poland",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "fullstack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth.…",
+      "published_at": "2026-12-29T18:12:30Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "8de44066568d31e92d0f00e08903f181276098ce89373529fffe861e5fc5eb7c",
+      "title": "Senior Machine Learning Engineer I // II",
+      "company": "Signifyd",
+      "link": "https://jobicy.com/jobs/173193-senior-machine-learning-engineer-i-ii-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "At Signifyd, we help merchants confidently grow their businesses by building trusted relationships with their customers. Our advanced technology, combined with a team genuinely invested in our clients’ success, creates frictionless shopping experiences,…",
+      "published_at": "2026-12-29T17:06:23Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "6d5157f5b1f45428fff6c0d2b0e783f89856af7ef423672ce341b36c4c07cb4c",
+      "title": "Staff Software Engineer",
+      "company": "AudioEye",
+      "link": "https://jobicy.com/jobs/173181-staff-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About the Team At AudioEye, we believe access to digital content is a fundamental right, not a privilege. Our mission is clear: eliminate every barrier to digital accessibility so that everyone, regardless of ability, can experience the web without…",
+      "published_at": "2026-12-29T17:05:48Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "237744cb3289c741dbb9995fd197f62a74b4078b70bcbd1a18bb9562f89d6be4",
+      "title": "Full Stack AI Engineer",
+      "company": "3Y Health",
+      "link": "https://jobicy.com/jobs/173178-full-stack-ai-engineer-3",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations…",
+      "published_at": "2026-12-29T16:56:12Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "f282e293f875bed2a0c4b975a2d8ad44b153bdb0b6549b54cde8e73aff4154e4",
+      "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+      "company": "IndieKidz GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
+      "location": "Berlin",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "generative ai",
+        "data scientist",
+        "data science",
+        "mlops"
+      ],
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "source": "Arbeitnow",
+      "description": "About Us We are building Occibo (occibo.com), an AI-powered SaaS app that helps children’s book creators go from raw manuscript to print-ready output fast. We are looking for a student intern (Unpaid mandatory Internship) who wants hands on work in image…",
+      "published_at": "2026-12-29T15:30:56Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
     {
       "id": "d9f48d2b8a34e101c0a711f7eee238fc3271af11ec77f833b791e5e3e5258f18",
       "title": "Senior dbt Developer (Analytics Engineer)",
@@ -358,6 +544,30 @@
       "fetched_at": "2026-12-29T02:52:24Z"
     },
     {
+      "id": "ea4914d6b00cf52d8a017d609c54c98b37923797c5a972c5eac83c58265505ca",
+      "title": "Cloud Services Software Engineer",
+      "company": "NVIDIA",
+      "link": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "devops"
+      ],
+      "source": "RemoteOK",
+      "description": "Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services.…",
+      "published_at": "2026-12-28T19:00:18Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
       "id": "ed6215b35800461e8c74791fb141f08caebd133dc3b30de99e327bc8d3e24151",
       "title": "Full-Stack Engineer - ElevenCreative Enterprise",
       "company": "ElevenLabs",
@@ -427,6 +637,177 @@
       "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from…",
       "published_at": "2026-12-28T18:40:14Z",
       "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "62985a3ce72f1b00e74bd8381343b40029793f2ecd282f142c7f4767a65d81ef",
+      "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+      "company": "PDI Technologies",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "javascript",
+        "react"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses…",
+      "published_at": "2026-12-28T12:40:21Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "7463fab0991176ffb9d667899470506bbe788e84617702b2f49ff51a093c012d",
+      "title": "Staff Software Engineer, Identity Platform",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers…",
+      "published_at": "2026-12-01T06:02:12Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "c9bb2855012c76f8f25e1d127cf572c778b91fa20dc790b2971826e02c2cb21e",
+      "title": "Staff Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers…",
+      "published_at": "2026-12-01T06:02:12Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "f429e97e0fe4e03c6f03a6074c8d3dcf68312d28aede38bfe80b5bbda31d1f46",
+      "title": "Engineering Manager, Brand Safety & Verification",
+      "company": "Reddit",
+      "link": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-brand-safety-verification?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
+      "published_at": "2026-12-01T06:02:12Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "fd35d31b69e0d19dda89245cdd88ea2a09f71e615a68addad236d8a7108e41df",
+      "title": "Senior Software Engineer",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes…",
+      "published_at": "2026-12-01T06:01:22Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "67a84e0aa2169054540e71c2713c56a7205fca0e61c89b288c16c65fce2bb754",
+      "title": "Senior Software Developer (R&D) - Canada",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "front-end",
+        "software engineer",
+        "software developer"
+      ],
+      "tags": [
+        "Front-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - Canada At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native…",
+      "published_at": "2026-12-01T06:01:15Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
+    },
+    {
+      "id": "a5aafd393d3c2d4b7d646d45efc1ca9312f3ca218a753166a8d9a80991b871c4",
+      "title": "Staff Developer Advocate – Content",
+      "company": "LiveKit",
+      "link": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States (Remote) About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in production. Since 2021, LiveKit has powered voice…",
+      "published_at": "2026-11-30T20:40:42Z",
+      "fetched_at": "2026-12-29T22:07:03Z"
     },
     {
       "id": "3e5dfd4da23bbca981f547d537ffb5fe895c69c28d4b3deca09064f559c98ecb",
