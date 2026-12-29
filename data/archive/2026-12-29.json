@@ -1,15 +1,247 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T02:52:24Z",
-  "total_jobs": 10,
+  "updated_at": "2026-12-29T12:15:13Z",
+  "total_jobs": 23,
   "counts_by_category": {
     "instructional-design": 0,
     "vacation-teaching": 0,
     "emploi-public-maroc": 1,
-    "ai-data-edtech": 2,
-    "python-web-dev": 7
+    "ai-data-edtech": 8,
+    "python-web-dev": 14
   },
   "jobs": [
+    {
+      "id": "d9f48d2b8a34e101c0a711f7eee238fc3271af11ec77f833b791e5e3e5258f18",
+      "title": "Senior dbt Developer (Analytics Engineer)",
+      "company": "Proxify AB",
+      "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "analytics engineer"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our…",
+      "published_at": "2026-12-29T11:51:49Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "645192e3fb619b4a9cdd827df6afa16f957c692bd118ef98a75c824a456b652e",
+      "title": "Senior Software Engineer, Autonomy Actions Sustaining",
+      "company": "Motional",
+      "link": "https://jobicy.com/jobs/173058-senior-software-engineer-autonomy-actions-sustaining",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Mission Summary: We are looking for a Senior Software Engineer to join our Actions Sustaining Team to diagnose, develop and deploy solutions to solve the immediate challenges facing our autonomous vehicle software. You will play a pivotal role in resolving…",
+      "published_at": "2026-12-29T08:26:16Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "feb625373be76e0f549211c4f4b7582668cd6150e4ad3d46f572ceb5494c2c40",
+      "title": "Software Engineer II, Backend",
+      "company": "Affirm",
+      "link": "https://jobicy.com/jobs/173050-software-engineer-ii-backend",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power…",
+      "published_at": "2026-12-29T07:56:53Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "3422145aebfea301697eb6ce669ad0d20ebb1e3ca30ee59c2e4ffcbdb977ca87",
+      "title": "Senior Software Engineer - Search Infrastructure",
+      "company": "Algolia",
+      "link": "https://jobicy.com/jobs/173040-senior-software-engineer-search-infrastructure-2",
+      "location": "France",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for…",
+      "published_at": "2026-12-29T07:41:35Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "b7359d5c33102c00050609035bb683cbb7cd65e5f1ff4069e359c6399f51a4d9",
+      "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+      "company": "Cara Care",
+      "link": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+      "location": "Germany",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data engineer"
+      ],
+      "tags": [
+        "Health",
+        "Wellness and Fitness",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Cara Care, a digital health company backed by Bayer AG, is on a mission to improve people’s digestive health through technology. As we expand our product portfolio and modernize our platform, we’re looking for a versatile, pragmatic, and forward-thinking…",
+      "published_at": "2026-12-29T06:20:19Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "daec17f5b6cbb497ad1dcaed88efa4c8229853ba0681c1342a29c7af7bc3c3bd",
+      "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+      "company": "Masabi",
+      "link": "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2",
+      "location": "Poland",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile…",
+      "published_at": "2026-12-29T05:18:01Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "bbfa35db1826a01a0ded7969f416487c86427e44b329a96d19a17aa863af13af",
+      "title": "Principal/Senior Clinical Data Scientist",
+      "company": "Precision Medicine Group",
+      "link": "https://jobicy.com/jobs/172998-principal-senior-clinical-data-scientist-2",
+      "location": "Hungary,  Poland,  Romania,  Serbia,  Slovakia,  Spain,  UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist"
+      ],
+      "tags": [
+        "Healthcare & Medical"
+      ],
+      "source": "Jobicy",
+      "description": "Position Summary: The Principal/Senior Clinical Scientist is responsible for leading the clinical science function across assigned Oncology, Rare Diseases, and/or Autoimmune clinical development programs, from study start-up through database lock, in…",
+      "published_at": "2026-12-29T05:17:59Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "4bc10d75de1de32243e713ea8c2e0312c71c0bfa93fa2cdd6e9f7b42be3c4a69",
+      "title": "AI Engineer (Remote - Contractor)",
+      "company": "Masabi",
+      "link": "https://jobicy.com/jobs/172997-ai-engineer-remote-contractor-2",
+      "location": "Romania",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile…",
+      "published_at": "2026-12-29T05:17:58Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "9e8013b9330f5d5726135d778e45cc2eb4f8965c2d5532502b84255d2e169e76",
+      "title": "Data Engineer, AI & Analytics (FTC)",
+      "company": "Masabi",
+      "link": "https://jobicy.com/jobs/172995-data-engineer-ai-analytics-ftc-2",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile…",
+      "published_at": "2026-12-29T05:17:34Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "8b666eb35f45bfee1a6ab319d2eb4f5454bc1df5292dd2923df3e454ccdbe65b",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
+      "link": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+      "location": "Germany",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "django",
+        "frontend",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Research",
+        "Computer Software",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500 enterprises informed and ahead of threats. Only…",
+      "published_at": "2026-12-29T03:20:14Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
     {
       "id": "ac5a5c36ca037e710b11de37f8bd00bedc34b3b872235eb42cf456712dfac040",
       "title": "Manager, Machine Learning Engineering, Checkout",
@@ -195,6 +427,82 @@
       "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from…",
       "published_at": "2026-12-28T18:40:14Z",
       "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "3e5dfd4da23bbca981f547d537ffb5fe895c69c28d4b3deca09064f559c98ecb",
+      "title": "Senior Software Developer - Canada",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "software developer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians…",
+      "published_at": "2026-11-30T18:34:01Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "89d74c380c906bc64f8c9ad453998969bb5233dc9bea0268d9acace840685ac3",
+      "title": "Senior Software Developer, Agentic AI - Canada",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "backend",
+        "javascript",
+        "typescript",
+        "software developer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help…",
+      "published_at": "2026-11-30T18:33:54Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
+    },
+    {
+      "id": "1da2c3e92c8422e1d57f561327d1020137a5efaaae5be051437a1ccf8a7e9c2f",
+      "title": "Staff Software Engineer, AI/ML",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers…",
+      "published_at": "2026-11-30T18:33:31Z",
+      "fetched_at": "2026-12-29T12:15:13Z"
     },
     {
       "id": "f6aed3a652b3ffd58d1aa80f969cd8d124ff5ee4649cf3bd71fa28a292404485",
