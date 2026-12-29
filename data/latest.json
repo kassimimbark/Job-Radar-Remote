@@ -1,20 +1,21 @@
 {
-  "updated_at": "2026-12-28T18:51:04Z",
+  "updated_at": "2026-12-29T02:52:24Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
   "available_dates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 32,
+    "instructional-design": 31,
     "vacation-teaching": 4,
-    "emploi-public-maroc": 10,
-    "ai-data-edtech": 105,
-    "python-web-dev": 149
+    "emploi-public-maroc": 11,
+    "ai-data-edtech": 104,
+    "python-web-dev": 150
   },
   "categories": [
     {
@@ -39,6 +40,192 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ac5a5c36ca037e710b11de37f8bd00bedc34b3b872235eb42cf456712dfac040",
+      "title": "Manager, Machine Learning Engineering, Checkout",
+      "company": "Affirm",
+      "link": "https://jobicy.com/jobs/172902-manager-machine-learning-engineering-checkout",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Join Affirm as a Machine Learning Engineering Manager and become a pivotal part…",
+      "published_at": "2026-12-28T23:30:16Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "46e36bb6ff0e3047ba480c17a14ea34a993d3846064d5adef6dfecf7c69beeb0",
+      "title": "Python Backend Developer",
+      "company": "Oowlish Technology",
+      "link": "https://jobicy.com/jobs/172896-python-backend-developer",
+      "location": "Brazil",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients…",
+      "published_at": "2026-12-28T23:26:56Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "48d840f199774fef0826aa7a23392f3793aaff2a5fad2483272b87978c3d20d9",
+      "title": "Solution Architect – AI / GenAI (Salesforce / ServiceNow)",
+      "company": "Neuron7.ai",
+      "link": "https://jobicy.com/jobs/172879-solution-architect-ai-genai-salesforce-servicenow",
+      "location": "APAC,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "genai",
+        "rag"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Solution Architect – AI / GenAI (Salesforce / ServiceNow) Location: India / US (Remote/Hybrid)Company: Neuron7.ai Role Overview We are looking for a highly skilled Solution Architect with deep expertise in Salesforce or ServiceNow ecosystems, combined with…",
+      "published_at": "2026-12-28T22:16:03Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "33353fe2dafe4d2e429c5917e4a5084d65086519726b8e2f0d97b499c20fd46d",
+      "title": "Senior Frontend Software Engineer | Fraud Services",
+      "company": "Wellhub",
+      "link": "https://jobicy.com/jobs/172853-senior-frontend-software-engineer-fraud-services",
+      "location": "Brazil",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "frontend",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and…",
+      "published_at": "2026-12-28T21:51:23Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "edc91f5dd8a92983a189cf099a97edcb453feb316d922a916990fa99c3d6f4d7",
+      "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+      "company": "LangChain",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "description": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform…",
+      "published_at": "2026-12-28T21:40:14Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "ed6215b35800461e8c74791fb141f08caebd133dc3b30de99e327bc8d3e24151",
+      "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+      "company": "ElevenLabs",
+      "link": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack"
+      ],
+      "tags": [
+        "Engineering & Product"
+      ],
+      "source": "Arbeitnow",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from…",
+      "published_at": "2026-12-28T18:40:14Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "0152cb25d91812ef8f3433511b9c8514c34cca5a38cda12f7c86582ec1ef833c",
+      "title": "Full-Stack Engineer - Ads Engine",
+      "company": "ElevenLabs",
+      "link": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "backend"
+      ],
+      "tags": [
+        "Engineering & Product"
+      ],
+      "source": "Arbeitnow",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from…",
+      "published_at": "2026-12-28T18:40:14Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "322a84c51010914f9ec3b0395e173f574c7d5acef528c2b1bf70871abd543867",
+      "title": "Full-Stack Engineer - Creative Agents",
+      "company": "ElevenLabs",
+      "link": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "frontend",
+        "backend"
+      ],
+      "tags": [
+        "Engineering & Product"
+      ],
+      "source": "Arbeitnow",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from…",
+      "published_at": "2026-12-28T18:40:14Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
     {
       "id": "a9f4145dabc294e17d2354a72c3d2e801d3ac8d65fc74488d5544b90af4255d1",
       "title": "AI QA Architect / AI Test Automation Lead",
@@ -5557,6 +5744,55 @@
       "fetched_at": "2026-12-25T11:12:24Z"
     },
     {
+      "id": "f6aed3a652b3ffd58d1aa80f969cd8d124ff5ee4649cf3bd71fa28a292404485",
+      "title": "Senior and Staff Data Scientist - Credit and Lending ML",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-and-staff-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "deep learning",
+        "nlp",
+        "data scientist",
+        "transformers"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one carried the storm safely out into the…",
+      "published_at": "2026-11-30T06:02:17Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
+      "id": "27311fcdbddbdeb5909582404714a97c9fdf402caecbdd9ef9465abf62f4d09d",
+      "title": "Principal Security Operation Engineer",
+      "company": "Bybit",
+      "link": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "front-end",
+        "javascript"
+      ],
+      "tags": [
+        "Front-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered…",
+      "published_at": "2026-11-30T06:02:17Z",
+      "fetched_at": "2026-12-29T02:52:24Z"
+    },
+    {
       "id": "6e8516ac31993a1d39ba70f1d1b072787e83b46ed48e05802cbc6cf080fb59dd",
       "title": "Senior Software Engineer, Backend Engineering",
       "company": "Maven Clinic",
@@ -6788,237 +7024,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote, US, Washington DC Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise…",
       "published_at": "2026-11-25T18:32:00Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "41df38ea53293fab6d43806583611cf80e9274a9c4e271d0ce8084b93211efc5",
-      "title": "Associate Sales Engineer, SE Desk - Northeast",
-      "company": "Samsara",
-      "link": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-northeast?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "computer vision"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - ME; Remote - NH; Remote - PA; Remote - VT Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things…",
-      "published_at": "2026-11-25T18:31:45Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c1d0225b7eab6821aeb7379c987c28f3a431ad9b0072a0e62427d3cbdc7423cc",
-      "title": "Associate Sales Engineer, SE Desk - Mid West",
-      "company": "Samsara",
-      "link": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mid-west?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "computer vision"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - ME; Remote - NH; Remote - PA; Remote - VT Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things…",
-      "published_at": "2026-11-25T18:31:45Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "5cf649b9e2ee96c4610b1b86a84f9e2f62d8ac98d79b63e4f1171ba97469183b",
-      "title": "Lakebase Associate Director Specialist-Manufacturing",
-      "company": "Databricks",
-      "link": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-specialist-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "back-end"
-      ],
-      "tags": [
-        "Back-End Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Atlanta, Georgia; Chicago, Illinois; Florida, United States; Kansas; New York City, New York; Remote - Illinois; Remote - Michigan; Remote - Ohio; Remote - Virginia SLSQ327R329 East Coast Midwest Databricks is seeking a Lakebase Associate…",
-      "published_at": "2026-11-25T18:31:11Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2df545abb711c4ff9b8c1b1ce0e99794a3f95ceb71c81423a52f1c1c9659ece6",
-      "title": "Lakebase Associate Director, Financial Services",
-      "company": "Databricks",
-      "link": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "back-end"
-      ],
-      "tags": [
-        "Back-End Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - New York SLSQ327R321 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their…",
-      "published_at": "2026-11-25T18:31:11Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "6575a00a76caf5beac0e621518faf5ecf9cfd434c0845b501327767bbb3718c3",
-      "title": "Director, Business Solutions",
-      "company": "6sense",
-      "link": "https://weworkremotely.com/remote-jobs/6sense-director-business-solutions?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "large language model"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of…",
-      "published_at": "2026-11-25T18:31:11Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8311de2c2ecba1d4208e5f5634b34c2ac76446a97b69f9a928442275feee7733",
-      "title": "Sr. Editor (Contract/Temporary) - D&D Universes Beyond",
-      "company": "Hasbro",
-      "link": "https://weworkremotely.com/remote-jobs/hasbro-sr-editor-contract-temporary-d-d-universes-beyond?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "instructional-design",
-      "category_label": "Instructional Design & E-learning",
-      "matched_keywords": [
-        "learning & development"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Renton, Washington, United States URL: http://www.hasbro.com We take play seriously. We’re looking for curious adventurers ready to find their party, fueled by imagination and drive to build what’s never been built before. At Hasbro and Wizards…",
-      "published_at": "2026-11-25T18:20:10Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c32549af6ad20f848d93e1e43bcc5016655288b38527d7a7a1e5d950ddf15dfc",
-      "title": "Principal Software Engineer",
-      "company": "Sumo Logic",
-      "link": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "full-stack",
-        "backend",
-        "typescript",
-        "software engineer"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States URL: http://www.sumologic.com Principal Systems Architect Sumo Logic is a cloud-native SaaS data analytics platform that solves complex observability and security problems. Customers choose our product because it allows them to…",
-      "published_at": "2026-11-25T18:00:10Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d5790eefbc9308126cb4a654519aafa4cf9ab9ab05c8a2c04f39195cf316572a",
-      "title": "Summer Intern - Quality (Health Policy / Economics) - Remote",
-      "company": "American Society of Anesthesiologists®",
-      "link": "https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full-stack"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Schaumburg, Illinois, United States URL: http://www.asahq.org Summer Intern – Quality (Health Policy/Economics) – Remote The American Society of Anesthesiologists (ASA) is currently hiring a remote Summer Intern for our Quality (CAPE)…",
-      "published_at": "2026-11-25T17:20:10Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "a96646beb0bad074652c948d75b90caaf7f6048e273b871e73ce308547bb948f",
-      "title": "QA/Test Engineer",
-      "company": "Oddball",
-      "link": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "full-stack"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe…",
-      "published_at": "2026-11-25T17:00:10Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "6b4a1edc59171a968073e3060f562e9c567e0fffd0f00601618931c277c37a9b",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "link": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "fullstack",
-        "full-stack",
-        "front-end"
-      ],
-      "tags": [
-        "fullstack",
-        "wordpress",
-        "OOP",
-        "themes",
-        "Software Development"
-      ],
-      "source": "Remotive",
-      "description": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with…",
-      "published_at": "2026-11-24T10:31:32Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
