@@ -1,15 +1,432 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T05:53:40Z",
-  "total_jobs": 13,
+  "updated_at": "2026-12-30T15:57:09Z",
+  "total_jobs": 35,
   "counts_by_category": {
     "instructional-design": 0,
     "vacation-teaching": 0,
     "emploi-public-maroc": 0,
-    "ai-data-edtech": 7,
-    "python-web-dev": 6
+    "ai-data-edtech": 19,
+    "python-web-dev": 16
   },
   "jobs": [
+    {
+      "id": "a3f360c5cc414c45da9b5ea919b95f741110a9738f3b9a7b29f9f528584082ba",
+      "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization",
+      "location": "Europe,  Israel",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-30T12:36:03Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "42f830657ab649f0f9113c352ff337e44f6da09dea28ef3acb7a3bcb18cc5fc3",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
+      "location": "Remote job",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend"
+      ],
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we…",
+      "published_at": "2026-12-30T12:31:34Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "f41c3aaa65f5daa52cce8bdbbd0fbaf33fab77ce80f8bfa8489f8dd46079c531",
+      "title": "Senior Data Engineer (TypeScript) - Real Estate - Brazil",
+      "company": "Truelogic",
+      "link": "https://jobicy.com/jobs/173469-senior-data-engineer-typescript-real-estate-brazil",
+      "location": "Brazil",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to…",
+      "published_at": "2026-12-30T12:25:26Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "7d184b6f13d1eb3e72488e3528d6fb2f66a0a8c2e95a08c7ffffffd54442bf21",
+      "title": "Senior Data Engineer (TypeScript) - Real Estate - Mexico",
+      "company": "Truelogic",
+      "link": "https://jobicy.com/jobs/173467-senior-data-engineer-typescript-real-estate-mexico",
+      "location": "Mexico",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to…",
+      "published_at": "2026-12-30T12:25:23Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "c2da336e6de4eda51d2bdc3c5cbbd879ef29075c5c77512f1096e138399d02fd",
+      "title": "Senior Data Engineer (PySpark & Cloud Data Platforms)",
+      "company": "Proxify AB",
+      "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-data-engineer-pyspark-cloud-data-platforms?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "data engineer",
+        "rag"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Data Engineer with deep expertise in PySpark to design, build, and optimize large-scale distributed data pipelines and modern cloud data…",
+      "published_at": "2026-12-30T11:45:50Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "7b24241cb5709a1e34b4e31ad2f7b1740458ee0bd2866b77adb29b83f25ce64a",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Proxify AB",
+      "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-machine-learning-engineer-6?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "tensorflow",
+        "keras"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior ML engineer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting…",
+      "published_at": "2026-12-30T11:34:12Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "46b8df43ba8cc9ca6d494ab1eb3238d0896453552bb1cc947307a2366a6ec0df",
+      "title": "Senior dbt Developer (Analytics Engineer)",
+      "company": "Proxify AB",
+      "link": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-dbt-developer-analytics-engineer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "analytics engineer"
+      ],
+      "tags": [
+        "All Other Remote"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior dbt Developer to lead the transformation of our clients' raw enterprise data into clean, high-performance, business-ready data models. In this role, you will own our…",
+      "published_at": "2026-12-30T11:30:12Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "ec1f5c7a95f16528bdf52214ca065ab265a6a67695f3c633088c731568309263",
+      "title": "Software Engineer II, Risk Engineering",
+      "company": "Flex",
+      "link": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+      "location": "Anywhere",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over…",
+      "published_at": "2026-12-30T11:17:10Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "58b721d90979f26a1fc2f28a19e5a52869ab15ebffefb1d87a643d6d691c5bd2",
+      "title": "Data Engineer",
+      "company": "WIN Home Inspection",
+      "link": "https://jobicy.com/jobs/173452-data-engineer-2",
+      "location": "APAC",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and…",
+      "published_at": "2026-12-30T11:16:23Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "baa46846bba0c4d0bad2580b4879569341a096eaa521e03cb3cd794d4e806014",
+      "title": "Software Engineer, Automation and Integrations (Legal Technology)",
+      "company": "BetterUp",
+      "link": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About BetterUp Let’s face it, a company whose mission is human transformation better have some fresh thinking about the employer/employee relationship. We do. We can’t cram it all in here, but you’ll start noticing it from the first interview. Even our…",
+      "published_at": "2026-12-30T11:16:14Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "1eb1e2271fa0efc23cde49109d5a469922ff04ff4070402a84f2223111668502",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH Personalberatung",
+      "link": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+      "location": "Berlin",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm",
+        "ai engineer"
+      ],
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "source": "Arbeitnow",
+      "description": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer…",
+      "published_at": "2026-12-30T10:30:56Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "19b97d4880a7d2cdbc510fc513ce11ab5756e6be7c8c45de00c3dce0f6f20df9",
+      "title": "Senior Software Engineer, Product Engineering - UK",
+      "company": "Ashby",
+      "link": "https://jobicy.com/jobs/173441-senior-software-engineer-product-engineering-uk-2",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features…",
+      "published_at": "2026-12-30T10:22:35Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "3cb1d6778b2f567e0308aa83ed058576097e695c4079172ba366b722e99f9812",
+      "title": "Staff Software Engineer, Product Engineering - UK",
+      "company": "Ashby",
+      "link": "https://jobicy.com/jobs/173439-staff-software-engineer-product-engineering-uk-2",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features…",
+      "published_at": "2026-12-30T10:22:10Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "312d2e4cd6a80100cddd18a2d45e592cdbfd1c2273a145e2601401fa3f640596",
+      "title": "Staff Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "link": "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features…",
+      "published_at": "2026-12-30T10:22:06Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "863c93d21d1255ce76fa751fe5436954473bf0e7d3d41a7df89ee213772f662a",
+      "title": "Intermediate Backend Engineer, Pipeline Authoring",
+      "company": "GitLab",
+      "link": "https://jobicy.com/jobs/173436-intermediate-backend-engineer-pipeline-authoring-2",
+      "location": "Poland",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million…",
+      "published_at": "2026-12-30T10:22:05Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "b18259e1cd12b134fc34fdf6d43e55ed039610f876df38d0dfc699a0825a34c9",
+      "title": "Senior Software Engineer, Product Engineering - EU",
+      "company": "Ashby",
+      "link": "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features…",
+      "published_at": "2026-12-30T10:21:37Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "86162766a5297fa3842955f0bdfbf97f5624fc6be231d9f2751b66e96dc27896",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "prompt engineering",
+        "mlops",
+        "pytorch",
+        "tensorflow"
+      ],
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-30T09:51:58Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "034f5c0b9e08e791bfe54ecc8f5c5f0e0a77536c5f710ab429fe176f7561713c",
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data engineer"
+      ],
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue…",
+      "published_at": "2026-12-30T09:51:58Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
     {
       "id": "db248082a92c510d04612e767727edda83b91281e292daf5bdca3ee230aeb571",
       "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
@@ -296,6 +713,101 @@
       "description": "Staff Software Engineer, AI-Native Systems Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies…",
       "published_at": "2026-12-29T23:06:02Z",
       "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "48f6d09bbf0ebfbb8e7b7ed3793ee8afad0b84ead78e25e65a0177463aa7ad68",
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "link": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of…",
+      "published_at": "2026-12-29T15:15:03Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "8c233b72309daac4e9cdde60e77e3b13934de8d0f2723027e2f8f30c7dab3688",
+      "title": "Senior Data Scientist - Growth",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In the 1840s, Charles Babbage and Ada Lovelace worked on an early version of the computer known as the “Analytics Engine”. In the words of computing…",
+      "published_at": "2026-12-01T18:31:33Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "afe2c7597602ae7e2fa236a7233edf76b13c328f1a9d0c84692d31ed429c0602",
+      "title": "Senior Software Engineer, Agentic AI",
+      "company": "Clover Health",
+      "link": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "backend",
+        "javascript",
+        "typescript",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help…",
+      "published_at": "2026-12-01T18:31:09Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "99cbeecf6aa6c87d2e73e28026b189092d8fee955a8d09dba25e618b19fb6232",
+      "title": "Senior Data Scientist - Credit and Lending ML",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one carried the storm safely out into the…",
+      "published_at": "2026-12-01T06:02:20Z",
+      "fetched_at": "2026-12-30T15:57:09Z"
     }
   ]
 }
