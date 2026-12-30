@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-29T22:07:03Z",
+  "updated_at": "2026-12-30T05:53:40Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
   "available_dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -14,8 +15,8 @@
     "instructional-design": 30,
     "vacation-teaching": 3,
     "emploi-public-maroc": 12,
-    "ai-data-edtech": 102,
-    "python-web-dev": 153
+    "ai-data-edtech": 106,
+    "python-web-dev": 149
   },
   "categories": [
     {
@@ -40,6 +41,293 @@
     }
   ],
   "jobs": [
+    {
+      "id": "db248082a92c510d04612e767727edda83b91281e292daf5bdca3ee230aeb571",
+      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173319-llm-engineer-post-training-remote-netherlands-2",
+      "location": "Netherlands,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:20:24Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "3a11701b6890cce76decc9a640a5268bda843a076dc26ab598602854c61b44d0",
+      "title": "LLM Engineer — Post-Training (Remote - Poland)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173318-llm-engineer-post-training-remote-poland-2",
+      "location": "Poland,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:18:02Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "8617f0792548eeb9de93ad42e8297124ac1d10e4e311547be0533abd113888ed",
+      "title": "LLM Engineer — Post-Training (Remote - Germany)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173317-llm-engineer-post-training-remote-germany-2",
+      "location": "Germany,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:18:00Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "1d7bf486c0d742f0cb6c46072d75d4e44e4bb4de20022c68f978a5910106420e",
+      "title": "LLM Engineer — Post-Training (Remote - France)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173316-llm-engineer-post-training-remote-france-2",
+      "location": "France,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:41Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "5e4c10f78c03a4744a02c10d380325c72593eb00f9a285d1f59ae8819d7b0ff4",
+      "title": "LLM Engineer — Post-Training (Remote - Italy)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
+      "location": "Italy,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:39Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "f1c8579935753a30b3d08af0f0f11dd725abfa7a4a0e3b032389906ddea1d3e3",
+      "title": "LLM Engineer — Post-Training (Remote - Portugal)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173314-llm-engineer-post-training-remote-portugal-2",
+      "location": "Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:21Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "dc071b9a6764ed7e5c202c7a60d9991459d019b069ff3400de22b8c8f061a89b",
+      "title": "LLM Engineer — Post-Training (Remote - Spain)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
+      "location": "Spain",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:16:57Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "1e235de7a4154730d867c17f055c54e53be114804a8380c4703df0fc946d37d8",
+      "title": "Senior Full Stack Product Engineer (TypeScript)",
+      "company": "Maze",
+      "link": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
+      "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "typescript"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Maze Maze is the user research platform that helps companies build the right products faster by making user insights available at the speed of product development. In most companies, research demand far exceeds supply. Time, cost, and lack of access to…",
+      "published_at": "2026-12-30T02:16:54Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "12053297be9a3a40367603db4f5c29fd130a14daced92904a97beb989cf6048a",
+      "title": "Software Engineer, Modeling and Simulation",
+      "company": "Kairos Power",
+      "link": "https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the…",
+      "published_at": "2026-12-30T01:15:51Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "9c92d9a92c1463582bea00bda5751615700694ba9be9e172e7a4b7e8d30f6847",
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:43Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "6f4258d7ee312ca1dd4e0c47c90f17ea4b8195e7b868ee333c6f3307aff6c276",
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:41Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "4fd3d9a40e1c31fec9caa9443b6edc9a821b3e9fed97cbde64b5030714e382fa",
+      "title": "Frontend Engineer, Ads",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173277-frontend-engineer-ads-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "frontend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:05Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "c7568409fb4cb075e5a988d8f9016480d693b877587d30cd833a06eabc50925a",
+      "title": "Staff Software Engineer, AI-Native Systems",
+      "company": "Wheel",
+      "link": "https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Staff Software Engineer, AI-Native Systems Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies…",
+      "published_at": "2026-12-29T23:06:02Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
     {
       "id": "7bee642e162c154907861b91c833646201510e0639ded773b410c68ed5dfc0fd",
       "title": "Senior Software Engineer",
@@ -6735,323 +7023,6 @@
       "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI…",
       "published_at": "2026-11-29T06:03:03Z",
       "fetched_at": "2026-12-27T15:14:25Z"
-    },
-    {
-      "id": "b118a48271bba0e0984d36f78829802b47843d6e1d8470f2431e142fb25b94d0",
-      "title": "Staff Software Engineer, Cloud Infrastructure",
-      "company": "Airbnb",
-      "link": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full-stack",
-        "software engineer"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every…",
-      "published_at": "2026-11-29T06:03:03Z",
-      "fetched_at": "2026-12-27T15:14:25Z"
-    },
-    {
-      "id": "724f321b9603681188e4a523f5764bbb777de7d50355616dc6884915d4285461",
-      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
-      "company": "Airbnb",
-      "link": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "deep learning",
-        "llm",
-        "data scientist",
-        "data science"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every…",
-      "published_at": "2026-11-29T06:02:58Z",
-      "fetched_at": "2026-12-27T15:14:25Z"
-    },
-    {
-      "id": "923b3c0481817966d0e3728f5fbbca5932c14daefa26d72abfb30cc0da834e8f",
-      "title": "Machine Learning Engineer (L3)",
-      "company": "Twilio",
-      "link": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning",
-        "llm"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft…",
-      "published_at": "2026-11-29T06:02:32Z",
-      "fetched_at": "2026-12-27T15:14:25Z"
-    },
-    {
-      "id": "649a4a806929b91b78951c6292f7a773138f0237f8441c13deb8c3765d830181",
-      "title": "Software Engineer II, EPD Ads",
-      "company": "Pinterest",
-      "link": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full-stack",
-        "frontend",
-        "backend",
-        "back-end",
-        "javascript",
-        "react"
-      ],
-      "tags": [
-        "Back-End Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a…",
-      "published_at": "2026-11-28T06:01:53Z",
-      "fetched_at": "2026-12-26T20:00:13Z"
-    },
-    {
-      "id": "99aa606a5a54f66f6ca53c94488aef8aa32ef18b1919572e5eacc9b23bc3e4f4",
-      "title": "Software Engineer II, AI Experience (Remote Eligible)",
-      "company": "Smartsheet",
-      "link": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "full-stack",
-        "frontend",
-        "front-end",
-        "backend",
-        "back-end"
-      ],
-      "tags": [
-        "Front-End Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best,…",
-      "published_at": "2026-11-28T06:00:59Z",
-      "fetched_at": "2026-12-26T20:00:13Z"
-    },
-    {
-      "id": "e6f9a14f467dde3d3d9c489e12cc21fc16e154ca1100d106c87c558a27eeda62",
-      "title": "Senior Software Engineer I, Agent Engineering (Remote Eligible)",
-      "company": "Smartsheet",
-      "link": "https://weworkremotely.com/remote-jobs/smartsheet-senior-software-engineer-i-agent-engineering-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "software engineer"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best,…",
-      "published_at": "2026-11-28T06:00:59Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "26f9f990ac121c36c55fbab08b07d8df41c64504e5615827f5c8d84a6b5fb081",
-      "title": "Principal Software Engineer",
-      "company": "Upstart",
-      "link": "https://weworkremotely.com/remote-jobs/upstart-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "typescript",
-        "next.js",
-        "node.js",
-        "software engineer"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
-      "published_at": "2026-11-27T18:31:53Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "e6e4e25cfaa5794fe76b58b043d57a7af368c918b46f60c257dddcdbfffdd273",
-      "title": "Staff Product Manager, Core UX",
-      "company": "MetaMask",
-      "link": "https://weworkremotely.com/remote-jobs/metamask-staff-product-manager-core-ux?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States - Remote, EMEA - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is…",
-      "published_at": "2026-11-27T18:31:16Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "150d3e19b70e6aceffd5c2191488f134eabcd5ce140150044cc2b5437acdca4b",
-      "title": "VP of Engineering",
-      "company": "Oscilar",
-      "link": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full-stack",
-        "frontend",
-        "backend"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote Vice President of Engineering Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud,…",
-      "published_at": "2026-11-27T15:44:08Z",
-      "fetched_at": "2026-12-25T21:13:58Z"
-    },
-    {
-      "id": "9fb0db4a80fa1e3dc9dd5245bc5b42d830e2052ae58ae3a477c90f0b410ffe91",
-      "title": "Senior iOS Engineer",
-      "company": "Tilt",
-      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-ios-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full stack",
-        "full-stack",
-        "backend"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
-      "published_at": "2026-11-27T14:20:38Z",
-      "fetched_at": "2026-12-25T21:13:58Z"
-    },
-    {
-      "id": "be8356806c68d31ecadb44359ac114a52b2e970f169fd7f6060758f58e5054c9",
-      "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
-      "company": "Oscilar",
-      "link": "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "full-stack",
-        "software engineer"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely…",
-      "published_at": "2026-11-27T12:40:39Z",
-      "fetched_at": "2026-12-25T21:13:58Z"
-    },
-    {
-      "id": "5bef0ae8c65fa2b838de245ce34e0b2d783cafc099eb84f0e0c0f1f243f10e40",
-      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
-      "company": "Vultr",
-      "link": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "full-stack",
-        "software engineer"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center…",
-      "published_at": "2026-11-27T11:40:39Z",
-      "fetched_at": "2026-12-25T21:13:58Z"
-    },
-    {
-      "id": "2dd7abeed31ef3578e730aad8e96d2d437ffd89f392da840fa19840f7f4523b0",
-      "title": "QA Automation Engineer",
-      "company": "Sardine",
-      "link": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "full-stack",
-        "javascript",
-        "typescript"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Japan Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and…",
-      "published_at": "2026-11-27T11:20:51Z",
-      "fetched_at": "2026-12-25T21:13:58Z"
     }
   ]
 }

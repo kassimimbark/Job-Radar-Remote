@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T05:53:40Z",
+  "total_jobs": 13,
+  "counts_by_category": {
+    "instructional-design": 0,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 0,
+    "ai-data-edtech": 7,
+    "python-web-dev": 6
+  },
+  "jobs": [
+    {
+      "id": "db248082a92c510d04612e767727edda83b91281e292daf5bdca3ee230aeb571",
+      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173319-llm-engineer-post-training-remote-netherlands-2",
+      "location": "Netherlands,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:20:24Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "3a11701b6890cce76decc9a640a5268bda843a076dc26ab598602854c61b44d0",
+      "title": "LLM Engineer — Post-Training (Remote - Poland)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173318-llm-engineer-post-training-remote-poland-2",
+      "location": "Poland,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:18:02Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "8617f0792548eeb9de93ad42e8297124ac1d10e4e311547be0533abd113888ed",
+      "title": "LLM Engineer — Post-Training (Remote - Germany)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173317-llm-engineer-post-training-remote-germany-2",
+      "location": "Germany,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:18:00Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "1d7bf486c0d742f0cb6c46072d75d4e44e4bb4de20022c68f978a5910106420e",
+      "title": "LLM Engineer — Post-Training (Remote - France)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173316-llm-engineer-post-training-remote-france-2",
+      "location": "France,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:41Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "5e4c10f78c03a4744a02c10d380325c72593eb00f9a285d1f59ae8819d7b0ff4",
+      "title": "LLM Engineer — Post-Training (Remote - Italy)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
+      "location": "Italy,  Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:39Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "f1c8579935753a30b3d08af0f0f11dd725abfa7a4a0e3b032389906ddea1d3e3",
+      "title": "LLM Engineer — Post-Training (Remote - Portugal)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173314-llm-engineer-post-training-remote-portugal-2",
+      "location": "Portugal",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:17:21Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "dc071b9a6764ed7e5c202c7a60d9991459d019b069ff3400de22b8c8f061a89b",
+      "title": "LLM Engineer — Post-Training (Remote - Spain)",
+      "company": "EverAI",
+      "link": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
+      "location": "Spain",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with…",
+      "published_at": "2026-12-30T02:16:57Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "1e235de7a4154730d867c17f055c54e53be114804a8380c4703df0fc946d37d8",
+      "title": "Senior Full Stack Product Engineer (TypeScript)",
+      "company": "Maze",
+      "link": "https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2",
+      "location": "Canada,  Netherlands,  Portugal,  Spain,  UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "typescript"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Maze Maze is the user research platform that helps companies build the right products faster by making user insights available at the speed of product development. In most companies, research demand far exceeds supply. Time, cost, and lack of access to…",
+      "published_at": "2026-12-30T02:16:54Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "12053297be9a3a40367603db4f5c29fd130a14daced92904a97beb989cf6048a",
+      "title": "Software Engineer, Modeling and Simulation",
+      "company": "Kairos Power",
+      "link": "https://jobicy.com/jobs/173306-software-engineer-modeling-and-simulation",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the…",
+      "published_at": "2026-12-30T01:15:51Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "9c92d9a92c1463582bea00bda5751615700694ba9be9e172e7a4b7e8d30f6847",
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:43Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "6f4258d7ee312ca1dd4e0c47c90f17ea4b8195e7b868ee333c6f3307aff6c276",
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:41Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "4fd3d9a40e1c31fec9caa9443b6edc9a821b3e9fed97cbde64b5030714e382fa",
+      "title": "Frontend Engineer, Ads",
+      "company": "Reddit",
+      "link": "https://jobicy.com/jobs/173277-frontend-engineer-ads-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "frontend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With…",
+      "published_at": "2026-12-29T23:06:05Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    },
+    {
+      "id": "c7568409fb4cb075e5a988d8f9016480d693b877587d30cd833a06eabc50925a",
+      "title": "Staff Software Engineer, AI-Native Systems",
+      "company": "Wheel",
+      "link": "https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Staff Software Engineer, AI-Native Systems Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies…",
+      "published_at": "2026-12-29T23:06:02Z",
+      "fetched_at": "2026-12-30T05:53:40Z"
+    }
+  ]
+}
