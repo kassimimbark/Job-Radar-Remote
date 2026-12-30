@@ -1,15 +1,223 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T15:57:09Z",
-  "total_jobs": 35,
+  "updated_at": "2026-12-30T21:58:13Z",
+  "total_jobs": 52,
   "counts_by_category": {
     "instructional-design": 0,
-    "vacation-teaching": 0,
-    "emploi-public-maroc": 0,
-    "ai-data-edtech": 19,
-    "python-web-dev": 16
+    "vacation-teaching": 1,
+    "emploi-public-maroc": 2,
+    "ai-data-edtech": 21,
+    "python-web-dev": 28
   },
   "jobs": [
+    {
+      "id": "df6a59ae68521381f116e06144b9f0ea9d819b1b849a09e129c4601e1127973e",
+      "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل هو 13 يناير 2027",
+      "company": "Administration / État (Maroc)",
+      "link": "https://alwadifa-club.com/emploi-public/recrutement-sntl-cadre-superieur-informatique-2027/106790/",
+      "location": "Maroc",
+      "scope": "maroc",
+      "modality": "presentiel",
+      "sector": "public",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "informatique",
+        "المعلوميات"
+      ],
+      "tags": [
+        "الوظيفة العمومية",
+        "آسفي",
+        "أكادير",
+        "الجديدة",
+        "الدار البيضاء"
+      ],
+      "source": "Alwadifa Club Maroc",
+      "description": "Alwadifa-Club.com Recrutement SNTL : 3 Cadres Supérieurs en Informatique (Réf: SNTL/CSINF2/2026) : découvrez l’avis officiel de recrutement de la Société Nationale des Transports et de la Logistique au sein de la Direction des Systèmes d’Information, avec…",
+      "published_at": "2026-12-30T19:25:44Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "c76efc11c0511fb9788dd08c46a5e8358cb74efcf0b1b05689d47169127a3e81",
+      "title": "Full Stack Engineer",
+      "company": "Roboflow",
+      "link": "https://jobicy.com/jobs/173536-full-stack-engineer-4",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the world programmable…",
+      "published_at": "2026-12-30T17:22:02Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "9271805b949011b8513e98e20d2139ff35daf52f9508ef3c51629c3e92bc016f",
+      "title": "Lead Technical Instructor",
+      "company": "Fivetran",
+      "link": "https://jobicy.com/jobs/173534-lead-technical-instructor-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "instructor"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance…",
+      "published_at": "2026-12-30T17:21:58Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "bc8ec53506a3c98fed45c4899bbfd030bd22d3a74700c0f3fe688aa580b6dc4d",
+      "title": "Senior Software Engineer (YDB Team)",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/173523-senior-software-engineer-ydb-team",
+      "location": "Europe",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-30T17:11:40Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "d5cff3f74c8648fa343135bf7718f695f6c1c7975f9922c7a24d06fb8735bfcd",
+      "title": "Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)",
+      "company": "Nebius",
+      "link": "https://jobicy.com/jobs/173522-senior-software-engineer-agentic-search-web-rendering-chromium",
+      "location": "Europe,  Israel",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the…",
+      "published_at": "2026-12-30T17:11:38Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "8603c12a3c674b64773c0afcbcdde5fdedeb1a2e9bdfa1c0549e79cf7fdc0626",
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "link": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Process",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur Stärkung der Wettbewerbsfähigkeit. Mit der «Digitale Factory Software Suite»…",
+      "published_at": "2026-12-30T15:51:29Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "8d33f90f9fe42d7153effa6fb19d71ead85f2d357f195a5b65bd5d34e3573764",
+      "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
+      "company": "Pleo",
+      "link": "https://jobicy.com/jobs/173497-senior-fullstack-data-analyst-growth-intelligence",
+      "location": "Denmark,  Portugal,  Spain,  UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "data analyst"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork…",
+      "published_at": "2026-12-30T14:38:21Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "b668447dc8156f83f3e2209f16e49cb0f6adb63267f3cdd340386fcd652dcbaf",
+      "title": "Senior Data Engineer (Growth Intelligence)",
+      "company": "Pleo",
+      "link": "https://jobicy.com/jobs/173496-senior-data-engineer-growth-intelligence",
+      "location": "Denmark,  Portugal,  Spain,  UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork…",
+      "published_at": "2026-12-30T14:38:20Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "64c4624f8ccedd78fe3ea3f433678c14a547fe4245f4183e8618ce65f6610f16",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "link": "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and…",
+      "published_at": "2026-12-30T13:21:40Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
     {
       "id": "a3f360c5cc414c45da9b5ea919b95f741110a9738f3b9a7b29f9f528584082ba",
       "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
@@ -715,6 +923,59 @@
       "fetched_at": "2026-12-30T05:53:40Z"
     },
     {
+      "id": "a0a1b5ccaff6b92d2dcd36f83c02e6702cc5ab91f1713c5ec9ea0e64546a6294",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "link": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "typescript",
+        "react",
+        "next.js",
+        "software engineer"
+      ],
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr"
+      ],
+      "source": "RemoteOK",
+      "description": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews,…",
+      "published_at": "2026-12-29T16:01:06Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "e926c159f975956f965b2e764807315a9ceec4445da0a66d5af0426460adc242",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer"
+      ],
+      "tags": [
+        "devops"
+      ],
+      "source": "RemoteOK",
+      "description": "Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming…",
+      "published_at": "2026-12-29T16:00:04Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
       "id": "48f6d09bbf0ebfbb8e7b7ed3793ee8afad0b84ead78e25e65a0177463aa7ad68",
       "title": "System Software Engineer",
       "company": "NVIDIA",
@@ -736,6 +997,154 @@
       "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of…",
       "published_at": "2026-12-29T15:15:03Z",
       "fetched_at": "2026-12-30T15:57:09Z"
+    },
+    {
+      "id": "2ddd5296ed718ee29d721c59cabd6f2e74b378c6b04fbf4572a7f23e6d919057",
+      "title": "Senior Technical Consultant - Front-end Development",
+      "company": "Veeva Systems",
+      "link": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "front-end",
+        "javascript",
+        "react",
+        "vue.js",
+        "software developer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New Jersey - Princeton Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B…",
+      "published_at": "2026-12-01T22:20:26Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "88f0f29f9c2e062474ad9ae3398713cec75e0cc832d4832251464c6177554ba3",
+      "title": "AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "company": "Bounteous",
+      "link": "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products,…",
+      "published_at": "2026-12-01T18:40:35Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "e86f20694250cbe97e96e03176dd9b442d888c16e8b08ad8c96eee9ac2425575",
+      "title": "Staff Software Engineer, Infrastructure",
+      "company": "Maven Clinic",
+      "link": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, New York, United States; San Francisco, CA; Remote, US; Seattle, Washington, United States Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven…",
+      "published_at": "2026-12-01T18:33:49Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "458291a68389dd81febc414d6000262779ec330107d8e08951fbb33b1e11f9ec",
+      "title": "Principal Data Scientist, User Ecosystem",
+      "company": "Reddit",
+      "link": "https://weworkremotely.com/remote-jobs/reddit-principal-data-scientist-user-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "data scientist",
+        "data science",
+        "pytorch"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
+      "published_at": "2026-12-01T18:33:26Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "7a30d6398c4b428f76d6fada50141dfe7e6b4a80ff1fcbbba96d2350718e7ec7",
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "company": "GitLab",
+      "link": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "back-end"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital…",
+      "published_at": "2026-12-01T18:32:52Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
+    },
+    {
+      "id": "6bfc99aca647efd221ccad886876b14c679847e65dfac0a811cadee9b81623ae",
+      "title": "Engineering Manager - Government Cloud",
+      "company": "Tines",
+      "link": "https://weworkremotely.com/remote-jobs/tines-engineering-manager-government-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "public",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States - Central (Remote); United States - East (Remote) Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their…",
+      "published_at": "2026-12-01T18:32:48Z",
+      "fetched_at": "2026-12-30T21:58:13Z"
     },
     {
       "id": "8c233b72309daac4e9cdde60e77e3b13934de8d0f2723027e2f8f30c7dab3688",
