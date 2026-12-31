@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:55:37Z",
+  "updated_at": "2026-12-31T16:13:59Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -13,11 +13,11 @@
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 27,
+    "instructional-design": 26,
     "vacation-teaching": 4,
     "emploi-public-maroc": 15,
-    "ai-data-edtech": 107,
-    "python-web-dev": 147
+    "ai-data-edtech": 102,
+    "python-web-dev": 153
   },
   "categories": [
     {
@@ -42,6 +42,194 @@
     }
   ],
   "jobs": [
+    {
+      "id": "b7170e8b7d987a1749672f24e07a0e769a16d0e8975e52962d98eefee6d8f4af",
+      "title": "Senior Backend Engineer, Platform (f/m/d)",
+      "company": "Apaleo",
+      "link": "https://jobicy.com/jobs/173811-senior-backend-engineer-platform-f-m-d-2",
+      "location": "Germany",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Join Apaleo and shape the future of hospitality tech Apaleo is the world’s most open, API-first property management platform, powering the next generation of hospitality operations. Our modular, AI-powered infrastructure lets hoteliers customise their tech…",
+      "published_at": "2026-12-31T11:07:13Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "09cc7fbfdbb2847657102d37d80b27123e5f94cf0d42afd73946432b1d14d212",
+      "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+      "company": "Filigran",
+      "link": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
+      "location": "France",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its…",
+      "published_at": "2026-12-31T11:06:37Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "4d12e6480568c583c163b26e33aea5aafd39cea866c13d4842b9fd8b7a0bf6b7",
+      "title": "DevEx Engineering Manager",
+      "company": "prolific",
+      "link": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "django",
+        "javascript",
+        "typescript",
+        "vue.js"
+      ],
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "description": "DevEx Engineering Manager&nbsp; Engineering &nbsp; &nbsp;Prolific Prolific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI…",
+      "published_at": "2026-12-31T09:55:17Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "f5dbfcb7cd420846e72a8ed2f9784d7d369536a552dd876da90df502ba1f7ac7",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828",
+      "location": "Remote job",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "llm",
+        "data scientist",
+        "data science",
+        "pytorch",
+        "fine-tuning"
+      ],
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we…",
+      "published_at": "2026-12-31T09:51:52Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "ea23fbbae9477655dc98fbb768339c59d91e4a775b407a93801412a43a6f0933",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2026-12-31T09:51:50Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "096699877c6b2c7356007012718fabcb1986e598cc8a6c39b683b0c3c175c4d6",
+      "title": "Senior Software Engineer, Ad Platform",
+      "company": "Wurl",
+      "link": "https://jobicy.com/jobs/173801-senior-software-engineer-ad-platform",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers…",
+      "published_at": "2026-12-31T09:50:50Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "eb9095658f1131a279ab4fb9cdd7f296ef457155567fb48b7961aefdb0efdc7d",
+      "title": "Staff Software Engineer, Tech Lead - NetBox Core",
+      "company": "NetBox Labs",
+      "link": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "NetBox Labs is seeking a Staff Software Engineer and Tech Lead for NetBox Core, a team in our Applications group. NetBox is a product that reaches people in a few ways: our open source community runs NetBox OSS; commercial customers use NetBox Cloud (SaaS)…",
+      "published_at": "2026-12-31T09:50:42Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
+    {
+      "id": "18ac830346feaf27fa3f56da3f999eef45ef52716191d51a066d55de65a4e362",
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "link": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+      "location": "EMEA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering…",
+      "published_at": "2026-12-31T09:07:13Z",
+      "fetched_at": "2026-12-31T16:13:59Z"
+    },
     {
       "id": "ec2f50d617266358b2d9efa334f4a9211edceebdbbbb5e5ceee5f6ad075f6909",
       "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل للترشيح هو 13 يناير 2027",
@@ -6809,190 +6997,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: San Francisco, CA or Remote (U.S.) About Doximity Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health…",
       "published_at": "2026-12-05T06:02:52Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "7bf1ddcffe96762a45cadf81702b2a5adbe94d266758583c4a33d4ee5e5987cb",
-      "title": "Solutions Architect - Strategic High Tech",
-      "company": "Databricks",
-      "link": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-strategic-high-tech?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "data science",
-        "pytorch",
-        "tensorflow",
-        "scikit-learn"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - California; San Francisco, California FEQ427R57 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. #LI-REMOTE As a Strategic Solutions Architect on the Digital…",
-      "published_at": "2026-12-05T06:02:01Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "1b41f3f1022c818cbaadedb0306540e7d7e678326b643ca5a2ddb1284b9d3ca1",
-      "title": "Senior Market Operations Analyst (MISO/SPP)",
-      "company": "Voltus",
-      "link": "https://weworkremotely.com/remote-jobs/voltus-senior-market-operations-analyst-miso-spp?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote The Role Voltus is hiring a Senior Market Operations Analyst to own the operational success of some of our most strategic markets, at a moment when the stakes for that work have never been higher.. You will be responsible for the…",
-      "published_at": "2026-12-04T21:00:04Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c657b2b08670947ec3f7cc946708433a181e5a3fc1471a45f295e3477d39a1cc",
-      "title": "Senior Product Designer - Cards & Credit",
-      "company": "Mercury",
-      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "instructional-design",
-      "category_label": "Instructional Design & E-learning",
-      "matched_keywords": [
-        "articulate"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1954, architect Eero Saarinen designed a radically modern bank branch for Irwin Union in Columbus, Indiana. With glass walls, no private offices, and a…",
-      "published_at": "2026-12-04T18:31:55Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "41ba32bb1fb49b3dc8b8c92206dc59324cb84a2bc2efa52b0f7bec190419812e",
-      "title": "Prime Operations Assistant",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - Argentina Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use…",
-      "published_at": "2026-12-04T18:31:27Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "dcbcc071707c878a83526bf0fb25e1f2477cbb45b693f621007ece9abedfdf6f",
-      "title": "Senior Manager, Analytics Engineering",
-      "company": "Upstart",
-      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-manager-analytics-engineering?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
-      "published_at": "2026-12-04T18:31:06Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "027dc8cfc0ae5e1ebb36a35a4304bd5fa9d56414207b0c6f39ce53b9fb5c2c2a",
-      "title": "Fraud Intelligence Analyst",
-      "company": "SentiLink",
-      "link": "https://weworkremotely.com/remote-jobs/sentilink-fraud-intelligence-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "data science"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work…",
-      "published_at": "2026-12-04T11:40:04Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "bd7c334d44468ac1f2eca5151506931ee9e5f0e99344befb73419ec531726190",
-      "title": "Technical Architect",
-      "company": "Snowflake",
-      "link": "https://weworkremotely.com/remote-jobs/snowflake-technical-architect?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "llm",
-        "genai",
-        "mlops"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: JP-Japan-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use…",
-      "published_at": "2026-12-04T10:40:09Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "1d1d15e41109e1b25c40f915838a025754850567b8d7d4bd853efdb74f6e9be7",
-      "title": "Data Science Manager II, Search Quality & Intelligence",
-      "company": "Pinterest",
-      "link": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "data scientist",
-        "data science"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
-      "published_at": "2026-12-04T06:03:12Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
