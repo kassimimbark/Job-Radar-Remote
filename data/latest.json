@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-30T21:58:13Z",
+  "updated_at": "2026-12-31T05:55:37Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
   "available_dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -14,9 +15,9 @@
   "counts_by_category": {
     "instructional-design": 27,
     "vacation-teaching": 4,
-    "emploi-public-maroc": 14,
-    "ai-data-edtech": 112,
-    "python-web-dev": 143
+    "emploi-public-maroc": 15,
+    "ai-data-edtech": 107,
+    "python-web-dev": 147
   },
   "categories": [
     {
@@ -41,6 +42,255 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ec2f50d617266358b2d9efa334f4a9211edceebdbbbb5e5ceee5f6ad075f6909",
+      "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل للترشيح هو 13 يناير 2027",
+      "company": "الشركة الوطنية للنقل والوسائل اللوجيستيكية",
+      "link": "https://alwadifa-maroc.com/offre/show/id/24076",
+      "location": "Maroc",
+      "scope": "maroc",
+      "modality": "presentiel",
+      "sector": "public",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "المعلوميات"
+      ],
+      "tags": [
+        "Maroc",
+        "Public (État)"
+      ],
+      "source": "Alwadifa Maroc (Public)",
+      "description": "تعلن الشركة الوطنية للنقل والوسائل اللوجيستيكية (SNTL) عن مباراة لتوظيف 3 أطر عليا في المعلوميات",
+      "published_at": "2026-12-31T09:00:00Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "df6f9e2f96e0cb0eb0fc0ac0b86d465d296804fa013835990601387ebc65e9d6",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "link": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+      "location": "APAC",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced…",
+      "published_at": "2026-12-31T01:52:22Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "0943910fa4f965ad30074fd082ef31ae0961252d66e5302f4b0f030ca4aa9761",
+      "title": "Software Engineer / Senior Software Engineer",
+      "company": "Leadership Connect",
+      "link": "https://jobicy.com/jobs/173668-software-engineer-senior-software-engineer",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who are we? At Leadership Connect, we believe that relationships are everything in business and in life. Founded by two former CEOs of S&P 500 companies and a former presidential press secretary, our premier information service is built for developing…",
+      "published_at": "2026-12-31T01:51:10Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "366e79053e593c980a1ed2ca559485d7bc187413eb57b719a5919b5de2e8250f",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "GitLab",
+      "link": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million…",
+      "published_at": "2026-12-31T00:55:40Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "410fb640d382b8c545040b3d4cde449db4ade54e94fe990ae8da924bf231547d",
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "link": "https://jobicy.com/jobs/173655-backend-engineer-source-code-repository-services-ruby",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million…",
+      "published_at": "2026-12-31T00:53:09Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "8d957cafb3461d4e59ff52fba73153153531b330488bddc8aaf72050ed9c3330",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm",
+        "ai engineer"
+      ],
+      "tags": [
+        "IT",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer…",
+      "published_at": "2026-12-31T00:31:33Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "9a1fdd54857071086fe29e420903fc6994a59214b4be0ba3a8290d41cef3bcdd",
+      "title": "Software Engineer",
+      "company": "webAI",
+      "link": "https://jobicy.com/jobs/173648-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data…",
+      "published_at": "2026-12-30T23:52:12Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "a0e7b532dc08f72315dcfdaaa8c0c6767d32ee21f4791323cb9679260939d150",
+      "title": "Data Engineer",
+      "company": "MKS2 Technologies",
+      "link": "https://jobicy.com/jobs/173616-data-engineer-3",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the…",
+      "published_at": "2026-12-30T23:35:45Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "3132c475c1f67ce196c3505cee24156027a7e1b7a1d000f4579d59a34bd889e3",
+      "title": "Staff Software Engineer",
+      "company": "Signifyd",
+      "link": "https://jobicy.com/jobs/173608-staff-software-engineer-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Signifyd, we help merchants confidently grow their businesses by building trusted relationships with their customers. Our advanced technology, combined with a team genuinely invested in our clients’ success, creates frictionless shopping experiences,…",
+      "published_at": "2026-12-30T21:51:58Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "0f577082b2aa8c38f4b1bdb566dcb032a977949843ea86fb1dc496bce2a1adec",
+      "title": "Lead Data Scientist",
+      "company": "ParetoHealth",
+      "link": "https://jobicy.com/jobs/173605-lead-data-scientist",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take control of healthcare costs through a smarter,…",
+      "published_at": "2026-12-30T21:51:55Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "b66c692dd18516a1df04b17974716f31d3e90f6145ea553c5c58278f6d385779",
+      "title": "Senior Software Engineer, Back-End Focus",
+      "company": "Kin Insurance",
+      "link": "https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "back-end",
+        "typescript",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas…",
+      "published_at": "2026-12-30T21:51:53Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
     {
       "id": "df6a59ae68521381f116e06144b9f0ea9d819b1b849a09e129c4601e1127973e",
       "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل هو 13 يناير 2027",
@@ -6743,256 +6993,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
       "published_at": "2026-12-04T06:03:12Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "e790b7db0e39babbd80b6bd1da38e5e1dbd229690a1591c90eb581f71fe80def",
-      "title": "Principal AI Security Specialist - Federal",
-      "company": "Zscaler",
-      "link": "https://weworkremotely.com/remote-jobs/zscaler-principal-ai-security-specialist-federal?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "llm",
-        "genai",
-        "rag"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: McLean, Virginia, USA; Remote - D.C., USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from…",
-      "published_at": "2026-12-04T06:02:38Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "b4d83b71d24ed76e0c5ad68b8c96c380105036eaae22f74787d97385293828f8",
-      "title": "Cyber Defense & Response Engineer",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-cyber-defense-response-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "llm",
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use…",
-      "published_at": "2026-12-04T06:01:12Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ce960540ba78b67875578c8a6e50d42d780fb197e2abf6a221dcda9c668b7ae1",
-      "title": "Principal Software Engineer",
-      "company": "Fivetran",
-      "link": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "software engineer"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, Arizona, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and…",
-      "published_at": "2026-12-03T18:33:06Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "a199c0a8ae4b09b82ead515836d7259e42348ddc32562cab6f7fb48228655c28",
-      "title": "Money Laundering Reporting Officer, ADGM",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-money-laundering-reporting-officer-adgm?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - UAE Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use…",
-      "published_at": "2026-12-03T18:32:25Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "6d75c699cfdc3744e51f29f90b9cafe047a5dee00c210dbf9b4d5ee3ad586003",
-      "title": "Social & Motion Brand Designer",
-      "company": "OKX",
-      "link": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: London, England, United Kingdom; Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX…",
-      "published_at": "2026-12-03T18:32:18Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "60e70efaa4f1966b55843303a813a03eec7bb6016fe1c405f1c4eb981f7d756e",
-      "title": "Lead Strategic Engagement Manager, Mexico",
-      "company": "Duolingo",
-      "link": "https://weworkremotely.com/remote-jobs/duolingo-lead-strategic-engagement-manager-mexico?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "edtech"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - Mexico Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! The Duolingo English Test (DET) is a digital-first, high-stakes English…",
-      "published_at": "2026-12-03T18:31:22Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "e744bfadd5ee04b63f154611a655f789287f48530d8e6a3e29fbfcfa17438ca2",
-      "title": "Principal AI Security Specialist - East",
-      "company": "Zscaler",
-      "link": "https://weworkremotely.com/remote-jobs/zscaler-principal-ai-security-specialist-east?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "llm",
-        "genai",
-        "rag"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Pennsylvania, USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero…",
-      "published_at": "2026-12-03T06:02:00Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "09ce35955fb56f8bd7dd36e4bbd1e0d9494daea2f313bb7d4ee808cef624e082",
-      "title": "Analyst II, Treasury Operations",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use…",
-      "published_at": "2026-12-03T06:01:41Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "cb020da131af4fcfa8690fa428d4bb439284b5d4638a9d4b47360199a326ab8e",
-      "title": "VBC Modeling Actuary",
-      "company": "Arcadia",
-      "link": "https://weworkremotely.com/remote-jobs/arcadia-vbc-modeling-actuary?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Boston, DC, Remote Arcadia is the most trusted healthcare platform powering outcomes. We transform complex healthcare data into trusted intelligence, helping providers, payers, and life sciences organizations act with clarity, make confident…",
-      "published_at": "2026-12-02T21:00:20Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c643c1e1f072b71d1395ee3802f63efe78f2650172307aacca5437e4a710cb85",
-      "title": "Compliance Analyst II, Fair Lending",
-      "company": "Affirm",
-      "link": "https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Legal, Compliance, and Public Affairs team…",
-      "published_at": "2026-12-02T18:33:15Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "a139ef7422626bf71e89455c2fd11af5f2c7bdfa6bacb656161df2912c217a33",
-      "title": "Senior Software Engineer - AI Platform",
-      "company": "ZoomInfo Technologies LLC",
-      "link": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "fastapi",
-        "software engineer"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Bethesda, Maryland, United States; Remote-US-CA; Vancouver, Washington, United States; Waltham, Massachusetts, United States ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life.…",
-      "published_at": "2026-12-02T18:33:08Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]

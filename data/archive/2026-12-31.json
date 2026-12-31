@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T05:55:37Z",
+  "total_jobs": 11,
+  "counts_by_category": {
+    "instructional-design": 0,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 1,
+    "ai-data-edtech": 3,
+    "python-web-dev": 7
+  },
+  "jobs": [
+    {
+      "id": "ec2f50d617266358b2d9efa334f4a9211edceebdbbbb5e5ceee5f6ad075f6909",
+      "title": "الشركة الوطنية للنقل والوسائل اللوجيستيكية: مباراة توظيف 3 أطر عليا في المعلوميات. آخر أجل للترشيح هو 13 يناير 2027",
+      "company": "الشركة الوطنية للنقل والوسائل اللوجيستيكية",
+      "link": "https://alwadifa-maroc.com/offre/show/id/24076",
+      "location": "Maroc",
+      "scope": "maroc",
+      "modality": "presentiel",
+      "sector": "public",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "المعلوميات"
+      ],
+      "tags": [
+        "Maroc",
+        "Public (État)"
+      ],
+      "source": "Alwadifa Maroc (Public)",
+      "description": "تعلن الشركة الوطنية للنقل والوسائل اللوجيستيكية (SNTL) عن مباراة لتوظيف 3 أطر عليا في المعلوميات",
+      "published_at": "2026-12-31T09:00:00Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "df6f9e2f96e0cb0eb0fc0ac0b86d465d296804fa013835990601387ebc65e9d6",
+      "title": "Software Engineer- Agentic AI & Integrations",
+      "company": "WIN Home Inspection",
+      "link": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+      "location": "APAC",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced…",
+      "published_at": "2026-12-31T01:52:22Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "0943910fa4f965ad30074fd082ef31ae0961252d66e5302f4b0f030ca4aa9761",
+      "title": "Software Engineer / Senior Software Engineer",
+      "company": "Leadership Connect",
+      "link": "https://jobicy.com/jobs/173668-software-engineer-senior-software-engineer",
+      "location": "Canada",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Who are we? At Leadership Connect, we believe that relationships are everything in business and in life. Founded by two former CEOs of S&P 500 companies and a former presidential press secretary, our premier information service is built for developing…",
+      "published_at": "2026-12-31T01:51:10Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "366e79053e593c980a1ed2ca559485d7bc187413eb57b719a5919b5de2e8250f",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "company": "GitLab",
+      "link": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million…",
+      "published_at": "2026-12-31T00:55:40Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "410fb640d382b8c545040b3d4cde449db4ade54e94fe990ae8da924bf231547d",
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "link": "https://jobicy.com/jobs/173655-backend-engineer-source-code-repository-services-ruby",
+      "location": "UK",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million…",
+      "published_at": "2026-12-31T00:53:09Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "8d957cafb3461d4e59ff52fba73153153531b330488bddc8aaf72050ed9c3330",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "llm",
+        "ai engineer"
+      ],
+      "tags": [
+        "IT",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer…",
+      "published_at": "2026-12-31T00:31:33Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "9a1fdd54857071086fe29e420903fc6994a59214b4be0ba3a8290d41cef3bcdd",
+      "title": "Software Engineer",
+      "company": "webAI",
+      "link": "https://jobicy.com/jobs/173648-software-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data…",
+      "published_at": "2026-12-30T23:52:12Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "a0e7b532dc08f72315dcfdaaa8c0c6767d32ee21f4791323cb9679260939d150",
+      "title": "Data Engineer",
+      "company": "MKS2 Technologies",
+      "link": "https://jobicy.com/jobs/173616-data-engineer-3",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the…",
+      "published_at": "2026-12-30T23:35:45Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "3132c475c1f67ce196c3505cee24156027a7e1b7a1d000f4579d59a34bd889e3",
+      "title": "Staff Software Engineer",
+      "company": "Signifyd",
+      "link": "https://jobicy.com/jobs/173608-staff-software-engineer-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "At Signifyd, we help merchants confidently grow their businesses by building trusted relationships with their customers. Our advanced technology, combined with a team genuinely invested in our clients’ success, creates frictionless shopping experiences,…",
+      "published_at": "2026-12-30T21:51:58Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "0f577082b2aa8c38f4b1bdb566dcb032a977949843ea86fb1dc496bce2a1adec",
+      "title": "Lead Data Scientist",
+      "company": "ParetoHealth",
+      "link": "https://jobicy.com/jobs/173605-lead-data-scientist",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data scientist",
+        "data science"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take control of healthcare costs through a smarter,…",
+      "published_at": "2026-12-30T21:51:55Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    },
+    {
+      "id": "b66c692dd18516a1df04b17974716f31d3e90f6145ea553c5c58278f6d385779",
+      "title": "Senior Software Engineer, Back-End Focus",
+      "company": "Kin Insurance",
+      "link": "https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "back-end",
+        "typescript",
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas…",
+      "published_at": "2026-12-30T21:51:53Z",
+      "fetched_at": "2026-12-31T05:55:37Z"
+    }
+  ]
+}
