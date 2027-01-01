@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:29:16Z",
+  "updated_at": "2027-01-01T22:03:47Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -17,8 +17,8 @@
     "instructional-design": 24,
     "vacation-teaching": 4,
     "emploi-public-maroc": 15,
-    "ai-data-edtech": 100,
-    "python-web-dev": 157
+    "ai-data-edtech": 99,
+    "python-web-dev": 158
   },
   "categories": [
     {
@@ -140,6 +140,33 @@
       "fetched_at": "2027-01-01T01:19:42Z"
     },
     {
+      "id": "9b9aa6230428ea92935aaf57ade07aad3e7a384f08ab6427fbfd3e37bebf442a",
+      "title": "Applied AI Solution Architect (Remote Opportunity)",
+      "company": "VetsEZ",
+      "link": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "natural language processing",
+        "prompt engineering",
+        "data science",
+        "mlops"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of…",
+      "published_at": "2026-12-31T20:45:02Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
       "id": "269d626ab842fcf7af5d75106e2738c0e38db9655aa931ade4e404dfcee5fcc4",
       "title": "Software Engineer I",
       "company": "Wurl",
@@ -160,6 +187,30 @@
       "description": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers…",
       "published_at": "2026-12-31T20:11:23Z",
       "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "4d28756cd804be203a1e41c836517870ec091ff80b773889aa33b3d2fe0bff57",
+      "title": "Senior Perception Software Engineer",
+      "company": "NVIDIA",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer",
+        "software developer"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of…",
+      "published_at": "2026-12-31T14:45:03Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
     },
     {
       "id": "b7170e8b7d987a1749672f24e07a0e769a16d0e8975e52962d98eefee6d8f4af",
@@ -6954,53 +7005,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
       "published_at": "2026-12-07T18:30:50Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "2ef7b14b44146ee0d04eecbb7856d777fac62fb873841c15c21f527b4b754bda",
-      "title": "Staff Data Scientist, Trust and Safety",
-      "company": "Pinterest",
-      "link": "https://weworkremotely.com/remote-jobs/pinterest-staff-data-scientist-trust-and-safety?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "data scientist"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
-      "published_at": "2026-12-06T18:31:43Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "42bc46e7aba622a9cbab7d78dc7cff27d5da263de22e335a03c87c67118a73c2",
-      "title": "Machine Learning Engineer II (ROA + LTV ML)",
-      "company": "Affirm",
-      "link": "https://weworkremotely.com/remote-jobs/affirm-machine-learning-engineer-ii-roa-ltv-ml?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "deep learning",
-        "scikit-learn"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. As a Machine Learning Engineer on our team, you…",
-      "published_at": "2026-12-06T06:04:53Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]

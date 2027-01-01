@@ -1,13 +1,13 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T12:29:16Z",
-  "total_jobs": 19,
+  "updated_at": "2027-01-01T22:03:47Z",
+  "total_jobs": 27,
   "counts_by_category": {
     "instructional-design": 1,
     "vacation-teaching": 0,
-    "emploi-public-maroc": 3,
-    "ai-data-edtech": 1,
-    "python-web-dev": 14
+    "emploi-public-maroc": 1,
+    "ai-data-edtech": 4,
+    "python-web-dev": 21
   },
   "jobs": [
     {
@@ -107,6 +107,33 @@
       "fetched_at": "2027-01-01T01:19:42Z"
     },
     {
+      "id": "9b9aa6230428ea92935aaf57ade07aad3e7a384f08ab6427fbfd3e37bebf442a",
+      "title": "Applied AI Solution Architect (Remote Opportunity)",
+      "company": "VetsEZ",
+      "link": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "natural language processing",
+        "prompt engineering",
+        "data science",
+        "mlops"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of…",
+      "published_at": "2026-12-31T20:45:02Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
       "id": "269d626ab842fcf7af5d75106e2738c0e38db9655aa931ade4e404dfcee5fcc4",
       "title": "Software Engineer I",
       "company": "Wurl",
@@ -127,6 +154,176 @@
       "description": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers…",
       "published_at": "2026-12-31T20:11:23Z",
       "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "4d28756cd804be203a1e41c836517870ec091ff80b773889aa33b3d2fe0bff57",
+      "title": "Senior Perception Software Engineer",
+      "company": "NVIDIA",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+      "location": "US Only",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "software engineer",
+        "software developer"
+      ],
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of…",
+      "published_at": "2026-12-31T14:45:03Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "8f7fb1d409d3813aad8ee86c510bf78f045b29340f2118158c276a2c6117c63c",
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "link": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "backend",
+        "back-end"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
+      "published_at": "2026-12-03T18:33:22Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "1808ceb09d5d2ca89d278528a36f4beedd06976e80d5bfaed81abe82838dc706",
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "link": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "back-end",
+        "software engineer"
+      ],
+      "tags": [
+        "Back-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
+      "published_at": "2026-12-03T18:33:07Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "da335e5a63c84a691bde70ea5830caeba042a8d4aba2e5d9f8d528f94a1dbd8b",
+      "title": "Software Development Manager",
+      "company": "BeyondTrust",
+      "link": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "javascript",
+        "react"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual…",
+      "published_at": "2026-12-03T18:32:18Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "787d3e59e288ed82c58be1bc47d5d1613dd575ab576648f3777827ebc068ed05",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this…",
+      "published_at": "2026-12-03T18:32:06Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "c2fe7508bc60c1434afc57f8ea547b1a0723324ecff54c5c936b310fd6d8d1f8",
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "link": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "data scientist",
+        "data science",
+        "mlops",
+        "scikit-learn"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital…",
+      "published_at": "2026-12-03T18:31:18Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "3ef1e6ad91aef88bd1ed0b898993b93e17f66b2d0fb59f6616cca974e70e13e6",
+      "title": "Senior Software Engineer II, Agentic Apps",
+      "company": "Kit",
+      "link": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "react",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote Kit is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better…",
+      "published_at": "2026-12-03T16:20:33Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
     },
     {
       "id": "68df309bde0b6b5a139d2857b3b17cae979656435d6fb188654fd805ec4858b9",
@@ -174,54 +371,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: United States SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work…",
       "published_at": "2026-12-03T14:00:27Z",
-      "fetched_at": "2027-01-01T12:29:16Z"
-    },
-    {
-      "id": "a84f45dba922e2e52655175004fe7e9c428b5ff13b6c47181031a92ed6442501",
-      "title": "Senior Credit Manager, US Card",
-      "company": "Tilt",
-      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "emploi-public-maroc",
-      "category_label": "Emploi Public (État — Maroc)",
-      "matched_keywords": [
-        "python",
-        "data science",
-        "machine learning"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
-      "published_at": "2026-12-03T13:00:26Z",
-      "fetched_at": "2027-01-01T12:29:16Z"
-    },
-    {
-      "id": "eb3185eb29e8315cfaca15ca0f880461d9772b5ebdb6a16b7f8bccabb071ed1f",
-      "title": "Solution Engineer",
-      "company": "Snowflake",
-      "link": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "emploi-public-maroc",
-      "category_label": "Emploi Public (État — Maroc)",
-      "matched_keywords": [
-        "python",
-        "data science",
-        "machine learning"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: AR-Argentina-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use…",
-      "published_at": "2026-12-03T12:40:25Z",
       "fetched_at": "2027-01-01T12:29:16Z"
     },
     {
@@ -481,6 +630,56 @@
       "description": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare. This critical role involves developing, integrating, and…",
       "published_at": "2026-08-05T05:52:46Z",
       "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "5278a3f886120eb7e182ff01b451678d7a6ed0cd359b77ef00a02df7d1ab90cc",
+      "title": "Senior Independent AI Engineer / Architect",
+      "company": "A.Team",
+      "link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "deep learning",
+        "llm",
+        "data scientist",
+        "mlops",
+        "ai engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: NYC and TLV URL: http://a.team/ai-jobs?utm_source=wwr&utm_medium=post&utm_campaign=wwrai Senior Independent AI Engineer / Architect Remote | Americas, Europe, or Israel Most AI engineers can find work. Finding work worth doing is harder. A.Team…",
+      "published_at": "2024-06-16T18:08:52Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
+    },
+    {
+      "id": "8996c96fe4781537ebff6a04b3ca17c91aa8ab3e59fd378a655204aab5bcefce",
+      "title": "Senior Independent Software Developer ($90-$170/hr)",
+      "company": "A.Team",
+      "link": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software developer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: NYC and TLV URL: https://build.a.team/wwrfastrackreferral Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn. At A·Team, we’ve turned this vision into reality for top-tier independent software…",
+      "published_at": "2024-06-16T17:30:51Z",
+      "fetched_at": "2027-01-01T22:03:47Z"
     }
   ]
 }
