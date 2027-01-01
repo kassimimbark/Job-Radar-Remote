@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:19:42Z",
+  "updated_at": "2027-01-01T12:29:16Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -14,11 +14,11 @@
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 26,
+    "instructional-design": 24,
     "vacation-teaching": 4,
     "emploi-public-maroc": 15,
     "ai-data-edtech": 100,
-    "python-web-dev": 155
+    "python-web-dev": 157
   },
   "categories": [
     {
@@ -43,6 +43,80 @@
     }
   ],
   "jobs": [
+    {
+      "id": "f5eabd6243d03f8d9ee08c3583ec9c8aa1a6ad0c244cae438804db6327fd9bdb",
+      "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+      "location": "Stuttgart",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "fullstack",
+        "frontend",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "description": "Du baust KI-Funktionen, die Menschen bei ihrer täglichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells über das geprüfte Ergebnis bis zur Oberfläche. Wer KI bisher…",
+      "published_at": "2027-01-01T09:30:59Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "d7b69e73c9a9583d01b57d8f10b7d238ff5c22a196d886cfedc632653572544e",
+      "title": "Analytics Manager, Full Stack",
+      "company": "Affirm",
+      "link": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. At Affirm, we exist for the moments that matter—giving people a clear,…",
+      "published_at": "2027-01-01T04:12:33Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "fc6bb43b238212957c0b26947cc16cc86826a4605ac76bc2f1eae4e0bfa7d91c",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2027-01-01T00:31:54Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
     {
       "id": "27e40ff80dd74ab299237c0ebd6834c51d2aedb5852408bed2217197b34e9935",
       "title": "Staff Software Engineer, Performance & Scalability",
@@ -6927,72 +7001,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. As a Machine Learning Engineer on our team, you…",
       "published_at": "2026-12-06T06:04:53Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "8bc1d8c8a818d5ea5ed62132db91b513db299b6ce1f95ed40ae1509cc80d9c17",
-      "title": "Sr. Technical Program Manager, Ads Delivery Infrastructure",
-      "company": "Pinterest",
-      "link": "https://weworkremotely.com/remote-jobs/pinterest-sr-technical-program-manager-ads-delivery-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "genai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
-      "published_at": "2026-12-06T06:03:54Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "5b1652a1b188c960d7b31479644d9a5b8cf8d061e0e374c5fb844c62d05b9d5d",
-      "title": "Product Designer, Docs & Learning",
-      "company": "Tailscale",
-      "link": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "instructional-design",
-      "category_label": "Instructional Design & E-learning",
-      "matched_keywords": [
-        "lms"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs…",
-      "published_at": "2026-12-06T06:02:14Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "bba007a002b996b2a9b8ce8a3a4c794f4fafbcc58af0d963aad2151c88931f59",
-      "title": "Product Designer, Docs & Learning",
-      "company": "Tailscale",
-      "link": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "instructional-design",
-      "category_label": "Instructional Design & E-learning",
-      "matched_keywords": [
-        "lms"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if…",
-      "published_at": "2026-12-06T06:02:11Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]

@@ -1,15 +1,89 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T01:19:42Z",
-  "total_jobs": 8,
+  "updated_at": "2027-01-01T12:29:16Z",
+  "total_jobs": 19,
   "counts_by_category": {
     "instructional-design": 1,
     "vacation-teaching": 0,
-    "emploi-public-maroc": 1,
-    "ai-data-edtech": 0,
-    "python-web-dev": 6
+    "emploi-public-maroc": 3,
+    "ai-data-edtech": 1,
+    "python-web-dev": 14
   },
   "jobs": [
+    {
+      "id": "f5eabd6243d03f8d9ee08c3583ec9c8aa1a6ad0c244cae438804db6327fd9bdb",
+      "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+      "location": "Stuttgart",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "fullstack",
+        "frontend",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "description": "Du baust KI-Funktionen, die Menschen bei ihrer täglichen Arbeit in einer Anwendung benutzen. Wir suchen jemanden, der das schon einmal bis in den Betrieb gebracht hat: vom Aufruf des Sprachmodells über das geprüfte Ergebnis bis zur Oberfläche. Wer KI bisher…",
+      "published_at": "2027-01-01T09:30:59Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "d7b69e73c9a9583d01b57d8f10b7d238ff5c22a196d886cfedc632653572544e",
+      "title": "Analytics Manager, Full Stack",
+      "company": "Affirm",
+      "link": "https://jobicy.com/jobs/174123-analytics-manager-full-stack",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. At Affirm, we exist for the moments that matter—giving people a clear,…",
+      "published_at": "2027-01-01T04:12:33Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "fc6bb43b238212957c0b26947cc16cc86826a4605ac76bc2f1eae4e0bfa7d91c",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "link": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "location": "Homeoffice",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "machine learning",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung.…",
+      "published_at": "2027-01-01T00:31:54Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
     {
       "id": "27e40ff80dd74ab299237c0ebd6834c51d2aedb5852408bed2217197b34e9935",
       "title": "Staff Software Engineer, Performance & Scalability",
@@ -53,6 +127,206 @@
       "description": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers…",
       "published_at": "2026-12-31T20:11:23Z",
       "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "68df309bde0b6b5a139d2857b3b17cae979656435d6fb188654fd805ec4858b9",
+      "title": "Senior Principal Forward Deployed Engineer",
+      "company": "Docker",
+      "link": "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "typescript",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently…",
+      "published_at": "2026-12-03T15:00:44Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "149c2b87447ba397acce6ab51216b668b83326937b5f0f07336d18187608517e",
+      "title": "Founding Mobile Software Engineer",
+      "company": "SentiLink",
+      "link": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work…",
+      "published_at": "2026-12-03T14:00:27Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "a84f45dba922e2e52655175004fe7e9c428b5ff13b6c47181031a92ed6442501",
+      "title": "Senior Credit Manager, US Card",
+      "company": "Tilt",
+      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "python",
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
+      "published_at": "2026-12-03T13:00:26Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "eb3185eb29e8315cfaca15ca0f880461d9772b5ebdb6a16b7f8bccabb071ed1f",
+      "title": "Solution Engineer",
+      "company": "Snowflake",
+      "link": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "python",
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: AR-Argentina-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use…",
+      "published_at": "2026-12-03T12:40:25Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "9b68b9da7de87d8beb6839fb642f23f51144cc240ae9482817c4e03c89c0639b",
+      "title": "Lead Forward Deployed Engineer",
+      "company": "Bounteous",
+      "link": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "backend",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Frisco, TX Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products,…",
+      "published_at": "2026-12-03T10:20:08Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "ba1a605e5b96ff46ae0369d2c3292e1af624f22c19085b8fa02c8fc88f4e062a",
+      "title": "Full-Stack Software Engineer, Signals",
+      "company": "Reddit",
+      "link": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "backend",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
+      "published_at": "2026-12-03T06:03:55Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "357acb2bbd8e5cf055ba2c8c484cc20bc16c47c0aa039e4876dd4d9e17148bd8",
+      "title": "Senior Database Reliability Engineer",
+      "company": "Sezzle",
+      "link": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "frontend",
+        "backend",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending…",
+      "published_at": "2026-12-03T06:02:48Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
+    },
+    {
+      "id": "d6bf65880ead7c803f80da875bf5a47c55503b7856c69dd12f4dfb2ff5dc9f00",
+      "title": "Senior Software Engineer",
+      "company": "Doximity",
+      "link": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "frontend",
+        "javascript",
+        "typescript",
+        "vue.js"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. Visa sponsorship is not available for this role. At Doximity, we’re revolutionizing how doctors connect,…",
+      "published_at": "2026-12-03T06:02:28Z",
+      "fetched_at": "2027-01-01T12:29:16Z"
     },
     {
       "id": "22cb71af4d50a990023cf83ae297855a04b889d371b310c5e51087e1cd0fe330",
