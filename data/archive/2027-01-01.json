@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T01:19:42Z",
+  "total_jobs": 8,
+  "counts_by_category": {
+    "instructional-design": 1,
+    "vacation-teaching": 0,
+    "emploi-public-maroc": 1,
+    "ai-data-edtech": 0,
+    "python-web-dev": 6
+  },
+  "jobs": [
+    {
+      "id": "27e40ff80dd74ab299237c0ebd6834c51d2aedb5852408bed2217197b34e9935",
+      "title": "Staff Software Engineer, Performance & Scalability",
+      "company": "Domino Data Lab",
+      "link": "https://jobicy.com/jobs/174052-staff-software-engineer-performance-scalability",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app…",
+      "published_at": "2026-12-31T22:12:09Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "269d626ab842fcf7af5d75106e2738c0e38db9655aa931ade4e404dfcee5fcc4",
+      "title": "Software Engineer I",
+      "company": "Wurl",
+      "link": "https://jobicy.com/jobs/174012-software-engineer-i",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers…",
+      "published_at": "2026-12-31T20:11:23Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "22cb71af4d50a990023cf83ae297855a04b889d371b310c5e51087e1cd0fe330",
+      "title": "Senior Engineering Manager - GTM",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-engineering-manager-gtm?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "backend",
+        "typescript",
+        "node.js"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States A business should feel like it’s having one conversation with Mercury, even when that conversation moves from a marketing email to a salesperson to the…",
+      "published_at": "2026-12-02T18:33:15Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "8da50527c92625935ab384ea60bce9223cf7962f155633801138b853a88db343",
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "link": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "typescript",
+        "react",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand…",
+      "published_at": "2026-12-02T18:32:55Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "2e784930a385d6d9e7a081d39e04764b470107bbcef884ce81696ec5bf25169a",
+      "title": "Senior Engineering Manager - Machine Learning Data Enablement",
+      "company": "Upstart",
+      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "python",
+        "machine learning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
+      "published_at": "2026-12-02T18:32:55Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "88fea852fb56387eb5803bbcb83e46e099149af5c4d89be037d8605900efba73",
+      "title": "AEM Front End Architect",
+      "company": "Bounteous",
+      "link": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full stack",
+        "full-stack",
+        "frontend",
+        "front-end",
+        "javascript",
+        "typescript"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products,…",
+      "published_at": "2026-12-02T18:20:21Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "6d4774b2374dc6dee99077696e51711ca4cc081f08e9eb1ffd8a550ff276b47f",
+      "title": "Process Trainer ( Service Desk)",
+      "company": "Anovia",
+      "link": "https://weworkremotely.com/remote-jobs/anovia-process-trainer-service-desk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "instructional-design",
+      "category_label": "Instructional Design & E-learning",
+      "matched_keywords": [
+        "e-learning",
+        "articulate",
+        "articulate 360",
+        "captivate",
+        "lms",
+        "moodle"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: India Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge…",
+      "published_at": "2026-12-02T08:40:40Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    },
+    {
+      "id": "9564e22d0751db93f6e96d56b710cb6867a87c35d8e7866194692bf093b7eaf5",
+      "title": "FULL TIME: Software Engineer Position - React and Rest",
+      "company": "Yooli",
+      "link": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "backend",
+        "typescript",
+        "react",
+        "node.js",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare. This critical role involves developing, integrating, and…",
+      "published_at": "2026-08-05T05:52:46Z",
+      "fetched_at": "2027-01-01T01:19:42Z"
+    }
+  ]
+}
