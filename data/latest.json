@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:46:13Z",
+  "updated_at": "2027-01-02T15:14:30Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
@@ -16,10 +16,10 @@
   ],
   "counts_by_category": {
     "instructional-design": 23,
-    "vacation-teaching": 4,
-    "emploi-public-maroc": 15,
-    "ai-data-edtech": 98,
-    "python-web-dev": 160
+    "vacation-teaching": 5,
+    "emploi-public-maroc": 16,
+    "ai-data-edtech": 95,
+    "python-web-dev": 161
   },
   "categories": [
     {
@@ -44,6 +44,120 @@
     }
   ],
   "jobs": [
+    {
+      "id": "375fbb7f62ee635ae27e9506144566238eb6c8ae492f91bb4dd83622c991c26a",
+      "title": "Data Analyst",
+      "company": "Veeam Software",
+      "link": "https://jobicy.com/jobs/174646-data-analyst",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "data analyst"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security…",
+      "published_at": "2027-01-02T10:51:41Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "fbb7ee278e9ce77c66581011d96c78ca3eed9833a9d229f443dd6dc21222e0fa",
+      "title": "Lead Instructor",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174636-lead-instructor",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "instructor"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:41:24Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "f261af669907bf7985f85312592f91eba8247b34427baf4cbb0d51b67bd36b78",
+      "title": "Senior Software Engineer, AI Engineer",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
+      "location": "Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:40:53Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "bd2c2c2e2373314fe37d42bd6ae84aa6f7d8ab246edb6035d67b80299fdb9840",
+      "title": "Backend Engineer, Agent Tools",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174631-backend-engineer-agent-tools",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:40:50Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "ed22820086614508e795490c5a56c3568253a489cfa2865e4f3665016871ebee",
+      "title": "Senior Software Engineer",
+      "company": "Hexa",
+      "link": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "typescript",
+        "next.js",
+        "software engineer"
+      ],
+      "tags": [
+        "Filiz"
+      ],
+      "source": "Arbeitnow",
+      "description": "Filiz est une startup SaaS de 30 personnes qui digitalise aujourd'hui les contrats d'apprentissage en France et construit son deuxième produit : un ERP nouvelle génération pour transformer la façon dont les établissements d'enseignement supérieur opèrent au…",
+      "published_at": "2027-01-02T09:40:11Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
     {
       "id": "611c89781de1c9368459991398087fbc8d3fe4bb7874a4881a8ccdd684ee125d",
       "title": "Staff MLOps Engineer",
@@ -6892,117 +7006,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote - FL; Remote - GA; Remote - NC; Remote - TN Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things…",
       "published_at": "2026-12-09T06:02:01Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d2fce15bc12b594c02db445a353ab36caba7ca4397d1e9698d7dcd8aca543c41",
-      "title": "Enterprise Core Sales Engineer - Northeast",
-      "company": "Samsara",
-      "link": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "javascript"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - MA; Remote - NJ; Remote - NY; Remote - PA Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things…",
-      "published_at": "2026-12-09T06:02:01Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "e7781bc677f55ea1d8148a15ed5974cf21605cf6badf9ab32d48d5b1ed65ca64",
-      "title": "Expansion Performance and Insights Analyst",
-      "company": "Tether Operations Limited",
-      "link": "https://weworkremotely.com/remote-jobs/tether-operations-limited-expansion-performance-and-insights-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "data science"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: London, Greater London, United Kingdom Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges…",
-      "published_at": "2026-12-08T23:20:18Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "d3df2bc6d179dc473cd22451f3a9a8d7017d9948f9fc3dee3d72d6a96336bc87",
-      "title": "Senior Manager, Bank Accounting and Regulatory Reporting",
-      "company": "Upstart",
-      "link": "https://weworkremotely.com/remote-jobs/upstart-senior-manager-bank-accounting-and-regulatory-reporting?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
-      "published_at": "2026-12-08T18:33:03Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "57c593ed13bffedadbe60a2dcce7c597d306f102946418831278080ba1fc804d",
-      "title": "Head of First Line Risk",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-head-of-first-line-risk?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use…",
-      "published_at": "2026-12-08T18:32:51Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "80905d18757a58cf8eb51eaa83362dd06ac956fb429021cfd63fe162e9d63baf",
-      "title": "Manager, People Technology",
-      "company": "Upstart",
-      "link": "https://weworkremotely.com/remote-jobs/upstart-manager-people-technology?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "generative ai"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
-      "published_at": "2026-12-08T18:32:51Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]

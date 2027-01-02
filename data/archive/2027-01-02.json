@@ -1,15 +1,129 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T05:46:13Z",
-  "total_jobs": 9,
+  "updated_at": "2027-01-02T15:14:30Z",
+  "total_jobs": 21,
   "counts_by_category": {
     "instructional-design": 0,
-    "vacation-teaching": 0,
-    "emploi-public-maroc": 2,
-    "ai-data-edtech": 3,
-    "python-web-dev": 4
+    "vacation-teaching": 1,
+    "emploi-public-maroc": 3,
+    "ai-data-edtech": 5,
+    "python-web-dev": 12
   },
   "jobs": [
+    {
+      "id": "375fbb7f62ee635ae27e9506144566238eb6c8ae492f91bb4dd83622c991c26a",
+      "title": "Data Analyst",
+      "company": "Veeam Software",
+      "link": "https://jobicy.com/jobs/174646-data-analyst",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "data analyst"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security…",
+      "published_at": "2027-01-02T10:51:41Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "fbb7ee278e9ce77c66581011d96c78ca3eed9833a9d229f443dd6dc21222e0fa",
+      "title": "Lead Instructor",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174636-lead-instructor",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "vacation-teaching",
+      "category_label": "Vacation & Formation IA",
+      "matched_keywords": [
+        "instructor"
+      ],
+      "tags": [
+        "Education & E-learning"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:41:24Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "f261af669907bf7985f85312592f91eba8247b34427baf4cbb0d51b67bd36b78",
+      "title": "Senior Software Engineer, AI Engineer",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174634-senior-software-engineer-ai-engineer",
+      "location": "Canada,  USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "ai engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:40:53Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "bd2c2c2e2373314fe37d42bd6ae84aa6f7d8ab246edb6035d67b80299fdb9840",
+      "title": "Backend Engineer, Agent Tools",
+      "company": "TRM Labs",
+      "link": "https://jobicy.com/jobs/174631-backend-engineer-agent-tools",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures…",
+      "published_at": "2027-01-02T10:40:50Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "ed22820086614508e795490c5a56c3568253a489cfa2865e4f3665016871ebee",
+      "title": "Senior Software Engineer",
+      "company": "Hexa",
+      "link": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "backend",
+        "typescript",
+        "next.js",
+        "software engineer"
+      ],
+      "tags": [
+        "Filiz"
+      ],
+      "source": "Arbeitnow",
+      "description": "Filiz est une startup SaaS de 30 personnes qui digitalise aujourd'hui les contrats d'apprentissage en France et construit son deuxième produit : un ERP nouvelle génération pour transformer la façon dont les établissements d'enseignement supérieur opèrent au…",
+      "published_at": "2027-01-02T09:40:11Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
     {
       "id": "611c89781de1c9368459991398087fbc8d3fe4bb7874a4881a8ccdd684ee125d",
       "title": "Staff MLOps Engineer",
@@ -145,6 +259,226 @@
       "fetched_at": "2027-01-02T05:46:13Z"
     },
     {
+      "id": "fe36a38b474d3ad42776ffe89c16483931df7a5fdf8527f886c6b7c480632b57",
+      "title": "Forward Deployed Engineer",
+      "company": "Databricks",
+      "link": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "fullstack",
+        "frontend",
+        "front-end",
+        "backend",
+        "javascript"
+      ],
+      "tags": [
+        "Front-End Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to…",
+      "published_at": "2026-12-04T18:31:32Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "b64e2f9ef7b5143a909d94e17911e767f98c59da9e8ae618d9533503132e9803",
+      "title": "Data Platform Engineer",
+      "company": "Climavision",
+      "link": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "backend"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States Data Platform Engineer Remote | United States About Climavision At Climavision, we’re rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution…",
+      "published_at": "2026-12-04T16:20:08Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "fde6c7eda32e9752ed41119a3473e8c83f8dfdb5ed1ded0a91645973ad172ef6",
+      "title": "Senior .NET Developer",
+      "company": "Lemon.io",
+      "link": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "maroc",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "front-end",
+        "back-end",
+        "typescript",
+        "react"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have…",
+      "published_at": "2026-12-04T12:49:47Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "77b5d3293995ae4b8b02fe923132457f6bd318226ab45d18a92e66272eea57d4",
+      "title": "Langfuse - Product Designer",
+      "company": "ClickHouse",
+      "link": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "next.js"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Germany Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is often the primary interface engineers use to debug, evaluate, and improve their LLM applications. The designs you ship will be used for hours each day…",
+      "published_at": "2026-12-04T10:20:23Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "3f33b52bb30ad81182c8dfbd8033d77c56c10e0f841925a84bf998fd83dc8433",
+      "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+      "company": "ClickHouse",
+      "link": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "python",
+        "full-stack",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York About the team The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of developers, data practitioners and AI agents…",
+      "published_at": "2026-12-04T10:00:05Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "0d8269ffdaa2d99a9d166b466ef01230daf5f0319e0c83d958081dc84b9294e2",
+      "title": "Sr. Software Engineer - Control Plane Platform",
+      "company": "ClickHouse",
+      "link": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "full-stack",
+        "frontend",
+        "typescript",
+        "react",
+        "software engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product,…",
+      "published_at": "2026-12-04T09:40:04Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "6ec592c00a15bc9a2300b1124be86e888b99eea8509c34a564b5862e281844e7",
+      "title": "Enterprise Tier 2 Service Ops & Data Analyst",
+      "company": "Shadow Objects",
+      "link": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data analyst"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: URL: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 Enterprise Tier 2 Service Operations & Data Analyst – Multiple Experience Levels Junior, Journeyman, and Senior…",
+      "published_at": "2026-12-04T08:20:08Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "11ed852a4c6b285062be3324a27ab0bb371ca7893ccd342d80a6f2fba26e19db",
+      "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+      "company": "Airbnb",
+      "link": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "emploi-public-maroc",
+      "category_label": "Emploi Public (État — Maroc)",
+      "matched_keywords": [
+        "data science",
+        "machine learning"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every…",
+      "published_at": "2026-12-04T06:02:53Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
+      "id": "ed24a3ba0fffddfd6156ca7b289007b102878ce2237db9601456c46950a0a4ac",
+      "title": "Senior Analytics Engineer - Marketing",
+      "company": "Mercury",
+      "link": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Remote",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "analytics engineer"
+      ],
+      "tags": [
+        "Full-Stack Programming"
+      ],
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its information was in many systems that did not connect.…",
+      "published_at": "2026-12-04T06:02:22Z",
+      "fetched_at": "2027-01-02T15:14:30Z"
+    },
+    {
       "id": "4fe20973c4dc088cfc0f484d2c108658146655c2677a42f4f133a71b0a4ff938",
       "title": "Engineering Manager, Ad Formats Foundation",
       "company": "Reddit",
@@ -168,54 +502,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the…",
       "published_at": "2026-12-04T06:01:32Z",
-      "fetched_at": "2027-01-02T05:46:13Z"
-    },
-    {
-      "id": "a84f45dba922e2e52655175004fe7e9c428b5ff13b6c47181031a92ed6442501",
-      "title": "Senior Credit Manager, US Card",
-      "company": "Tilt",
-      "link": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "emploi-public-maroc",
-      "category_label": "Emploi Public (État — Maroc)",
-      "matched_keywords": [
-        "python",
-        "data science",
-        "machine learning"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - US Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
-      "published_at": "2026-12-03T13:00:26Z",
-      "fetched_at": "2027-01-02T05:46:13Z"
-    },
-    {
-      "id": "eb3185eb29e8315cfaca15ca0f880461d9772b5ebdb6a16b7f8bccabb071ed1f",
-      "title": "Solution Engineer",
-      "company": "Snowflake",
-      "link": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "emploi-public-maroc",
-      "category_label": "Emploi Public (État — Maroc)",
-      "matched_keywords": [
-        "python",
-        "data science",
-        "machine learning"
-      ],
-      "tags": [
-        "Full-Stack Programming"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: AR-Argentina-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use…",
-      "published_at": "2026-12-03T12:40:25Z",
       "fetched_at": "2027-01-02T05:46:13Z"
     }
   ]
