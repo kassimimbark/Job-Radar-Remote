@@ -1,9 +1,10 @@
 {
-  "updated_at": "2027-01-01T22:03:47Z",
+  "updated_at": "2027-01-02T05:46:13Z",
   "total_jobs": 300,
   "max_jobs_limit": 300,
   "max_archive_days": 30,
   "available_dates": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -14,11 +15,11 @@
     "2026-12-25"
   ],
   "counts_by_category": {
-    "instructional-design": 24,
+    "instructional-design": 23,
     "vacation-teaching": 4,
     "emploi-public-maroc": 15,
-    "ai-data-edtech": 99,
-    "python-web-dev": 158
+    "ai-data-edtech": 98,
+    "python-web-dev": 160
   },
   "categories": [
     {
@@ -43,6 +44,140 @@
     }
   ],
   "jobs": [
+    {
+      "id": "611c89781de1c9368459991398087fbc8d3fe4bb7874a4881a8ccdd684ee125d",
+      "title": "Staff MLOps Engineer",
+      "company": "Quilter",
+      "link": "https://jobicy.com/jobs/174490-staff-mlops-engineer",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "mlops"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "About Quilter At Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering,…",
+      "published_at": "2027-01-02T02:41:58Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
+    {
+      "id": "b58469c6815aa633ae06b7b929254886ace62e565e32d8816e32b4f5bc40d137",
+      "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+      "company": "Smartsheet",
+      "link": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2",
+      "location": "Bulgaria",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Jobicy",
+      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and…",
+      "published_at": "2027-01-02T01:55:24Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
+    {
+      "id": "3c6923d8f56913db35a2144b9903f230150217408f16476b27f9c1f0bb22c381",
+      "title": "Staff Software Engineer, Test Systems & Tooling",
+      "company": "Temporal Technologies",
+      "link": "https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "QA & Testing"
+      ],
+      "source": "Jobicy",
+      "description": "Role Summary Temporal’s reliability is foundational to our value proposition, and as more customers run mission-critical workloads on Temporal, we need the ability to validate changes under production-like conditions and realistic failure modes before they…",
+      "published_at": "2027-01-02T00:40:57Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
+    {
+      "id": "8b903ff0d83b3125968e7c429a934390d1cbbd51059725cbcc6ba26751e14b46",
+      "title": "Senior Software Engineer, Reliability",
+      "company": "Temporal Technologies",
+      "link": "https://jobicy.com/jobs/174460-senior-software-engineer-reliability",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "python-web-dev",
+      "category_label": "Développement Python / Web",
+      "matched_keywords": [
+        "software engineer"
+      ],
+      "tags": [
+        "DevOps & Infrastructure"
+      ],
+      "source": "Jobicy",
+      "description": "Role Summary Join the Reliability team as a Senior Software Engineer, reporting to Tushar Roy, and help improve the reliability of operating Temporal Cloud end to end. You’ll build an AI-first reliability experience, including building a Reliability Agent…",
+      "published_at": "2027-01-02T00:40:53Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
+    {
+      "id": "e957e2186d9fdeac301e50714f394f86ffbf5e0e675b3218944dfc741b4602be",
+      "title": "AWS Data Engineer (Senior) (Freelancer)",
+      "company": "Mactores",
+      "link": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+      "location": "APAC",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery…",
+      "published_at": "2027-01-01T22:41:23Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
+    {
+      "id": "2e2f8f99956da06dac8002ed6bddca9d0cdeba54a6f7a84c8451d680fe5484aa",
+      "title": "AWS Data Engineer (Senior)",
+      "company": "Mactores",
+      "link": "https://jobicy.com/jobs/174437-aws-data-engineer-senior-2",
+      "location": "USA",
+      "scope": "international",
+      "modality": "remote",
+      "sector": "prive",
+      "category": "ai-data-edtech",
+      "category_label": "IA & Data / EdTech",
+      "matched_keywords": [
+        "data science",
+        "data engineer"
+      ],
+      "tags": [
+        "Data Science & Analytics"
+      ],
+      "source": "Jobicy",
+      "description": "Mactores is the agent-native AWS modernization firm. Most modernization work doesn't ship, it stalls in pilots, slips a year, or lands at three times the budget. We exist to ship it: production systems running, legacy retired, outcomes measured. Our delivery…",
+      "published_at": "2027-01-01T22:41:19Z",
+      "fetched_at": "2027-01-02T05:46:13Z"
+    },
     {
       "id": "f5eabd6243d03f8d9ee08c3583ec9c8aa1a6ad0c244cae438804db6327fd9bdb",
       "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
@@ -6868,143 +7003,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape…",
       "published_at": "2026-12-08T18:32:51Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "678e1d78ee4cbdb5227b4b21272b24f1c15a671f5e2a50f61a99308a8473a020",
-      "title": "Enterprise Core Sales Engineer - Midwest",
-      "company": "Samsara",
-      "link": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-midwest?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "python-web-dev",
-      "category_label": "Développement Python / Web",
-      "matched_keywords": [
-        "python",
-        "javascript"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - Chicago; Remote - MN; Remote - MO; Remote - OH; Remote - WI Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness…",
-      "published_at": "2026-12-08T18:32:37Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "fe199ea6fc7fad4da98bd52ea5648918129cff08a88dc37b72de87ba36eddbef",
-      "title": "People Process Optimization Specialist",
-      "company": "Stripe",
-      "link": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe…",
-      "published_at": "2026-12-08T18:31:14Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "7e331e4de31c58f0d3b4ba141f15d21db136409df6524221b6f62f406b09291a",
-      "title": "Manager, Machine Learning Engineering, Checkout",
-      "company": "Affirm",
-      "link": "https://weworkremotely.com/remote-jobs/affirm-manager-machine-learning-engineering-checkout?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "deep learning",
-        "transformers"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote UK At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Join Affirm as a Machine Learning Engineering Manager…",
-      "published_at": "2026-12-07T18:33:12Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "ab32f311bf8ca5297a92d444773557a1be1c2fc0b49da7957081d4fbf916c4a3",
-      "title": "Communications Director, North America",
-      "company": "Celonis",
-      "link": "https://weworkremotely.com/remote-jobs/celonis-communications-director-north-america?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "artificial intelligence"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, US, Washington DC Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise…",
-      "published_at": "2026-12-07T18:31:42Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "4c8731d8c161d51862ce6700795aad03f21e6609a1e299a1981b436ccfc60ecb",
-      "title": "Risk & Monitoring Analyst III",
-      "company": "Coinbase",
-      "link": "https://weworkremotely.com/remote-jobs/coinbase-risk-monitoring-analyst-iii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "instructional-design",
-      "category_label": "Instructional Design & E-learning",
-      "matched_keywords": [
-        "learning & development",
-        "l&d"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins,…",
-      "published_at": "2026-12-07T18:31:03Z",
-      "fetched_at": "2026-12-25T11:12:24Z"
-    },
-    {
-      "id": "c5e60b3c28f040eb343f953506acbe71abf5f9c8b1af346f3cc4206b18f70bbf",
-      "title": "Staff Machine Learning Engineer, Homefeed",
-      "company": "Pinterest",
-      "link": "https://weworkremotely.com/remote-jobs/pinterest-staff-machine-learning-engineer-homefeed?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "location": "Remote",
-      "scope": "international",
-      "modality": "remote",
-      "sector": "prive",
-      "category": "ai-data-edtech",
-      "category_label": "IA & Data / EdTech",
-      "matched_keywords": [
-        "machine learning",
-        "llm"
-      ],
-      "tags": [
-        "All Other Remote"
-      ],
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission…",
-      "published_at": "2026-12-07T18:30:50Z",
       "fetched_at": "2026-12-25T11:12:24Z"
     }
   ]
